@@ -2,6 +2,28 @@
 
 This project preprocesses the ToN-IoT network CSV files in `Raw_DATASET`, trains a LightGBM binary classifier, and evaluates a constrained PGD attack on held-out true-positive flows.
 
+## Repository layout
+
+```text
+src/Model/                    Detector training, verification and inference
+src/pre_processing/           Data cleaning, transformations and splitting
+scripts/                      PGD, surrogate and verification scripts
+dashboard/                    Local web interface and Python server
+tests/                        Pipeline tests
+docs/                         Project reports
+Raw_DATASET/                  Local raw datasets (not included in Git)
+data_split/Raw_DATASET/       Local prepared splits (not included in Git)
+model_results/Raw_DATASET/    Saved detector, preprocessing and metrics
+falsification_luqman/results/ Saved adversarial experiment artifacts
+main.py                       Pipeline entry point
+pyproject.toml                Python package metadata
+requirements.txt              Python dependencies
+```
+
+This is a Python project, so `src`, `scripts`, `tests`, and `docs` serve the usual source, executable-script, test, and documentation roles; empty `bin` or `lib` directories are not needed. Existing data and result paths are retained so previously generated artifacts remain available. The `Model` and `pre_processing` module names are retained for compatibility with saved Python artifacts. The PDFs in `docs/` describe a prior project snapshot and may reference the earlier layout.
+
+Install dependencies with `python -m pip install -r requirements.txt`. For editable package imports outside the provided entry points, run `python -m pip install -e .`. The pipeline and dashboard entry points also add `src` to the import path automatically.
+
 ## Data and preprocessing
 
 Place the 23 `Network_dataset_*.csv` files in `Raw_DATASET/`. Their `ts`, `label`, and `type` columns select the Zeek-style preprocessing path. Files are ordered by their numeric suffix and grouped chronologically into training, validation, and test portions, with timestamp boundaries used to keep equal timestamps together. With 23 files the nominal groups are 16, 3, and 4 files; row totals depend on the timestamps and file sizes.
@@ -34,13 +56,13 @@ Or run the virtual environment's interpreter directly:
 
 The MLP supplies gradients because LightGBM is not differentiable; the selected flows and final evasion rate are evaluated against LightGBM. Outputs are under `falsification_luqman/results/Raw_DATASET/attack_100k/`, including the original selected samples, generated prepared features, raw before/after changes, and `lightgbm_eps_0p50_results.json` and predictions. Original labels remain attack (1). The script reports how many predictions flip to normal; it does not guarantee that every attack succeeds. Changes are feature-space simulations, not proof of network-level feasibility. The derived `src_ip_bytes` is constrained by the byte/packet rule rather than independently bounded by epsilon.
 
-Preprocessing is disabled in `main.py`. Constrained PGD requires the fitted preprocessing settings that produced the existing split; CSV files alone do not contain the numerical scaler and categorical mappings. The pipeline accepts either the original `data_split/Raw_DATASET/preprocessor.joblib` or a reconstruction at `model_results/Raw_DATASET/preprocessor.joblib`. To reconstruct missing settings without rewriting the split CSVs, run `python falsification_luqman/reconstruct_preprocessor.py`; it fits on raw training files and compares samples with the prepared training files before saving. Sample comparisons do not prove equality for every row. The reconstruction manifest records the checked files and artifact hash; changes to those inputs prevent its reuse.
+Preprocessing is disabled in `main.py`. Constrained PGD requires the fitted preprocessing settings that produced the existing split; CSV files alone do not contain the numerical scaler and categorical mappings. The pipeline accepts either the original `data_split/Raw_DATASET/preprocessor.joblib` or a reconstruction at `model_results/Raw_DATASET/preprocessor.joblib`. To reconstruct missing settings without rewriting the split CSVs, run `python scripts/reconstruct_preprocessor.py`; it fits on raw training files and compares samples with the prepared training files before saving. Sample comparisons do not prove equality for every row. The reconstruction manifest records the checked files and artifact hash; changes to those inputs prevent its reuse.
 
-To run the PGD evaluation against an existing saved LightGBM model instead of retraining it, first verify the model and current test split with `python falsification_luqman/verify_existing_model.py`, then run `python main.py --reuse-model`. The pipeline checks that the model hash and test-file inventory still match that verified baseline. This does not establish how the saved model was trained. On Windows the reuse mode requires at least 1.5 GiB of available RAM to start; this is not a guarantee that the evaluation will fit.
+To run the PGD evaluation against an existing saved LightGBM model instead of retraining it, first verify the model and current test split with `python scripts/verify_existing_model.py`, then run `python main.py --reuse-model`. The pipeline checks that the model hash and test-file inventory still match that verified baseline. This does not establish how the saved model was trained. On Windows the reuse mode requires at least 1.5 GiB of available RAM to start; this is not a guarantee that the evaluation will fit.
 
 The comparison report gives accuracy on the selected true-positive attack rows before and after PGD, plus full-test accuracy before and after replacing just those selected rows with their adversarial versions. Other test predictions remain unchanged.
 
-The full pipeline processes millions of rows and can require substantial memory and runtime. On Windows it will refuse to start with less than 2 GiB currently available; this is a minimum guard, not a guarantee that the full run will fit. Training replaces the current model/report. Its full 100,000-flow run has not been verified on this machine. The PGD scripts derive from Luqman?s `falsification_luqman_pt1` branch at `0929831`; prior branch results are not presented as results for this model.
+The full pipeline processes millions of rows and can require substantial memory and runtime. On Windows it will refuse to start with less than 2 GiB currently available; this is a minimum guard, not a guarantee that the full run will fit. Training replaces the current model/report. The saved-model PGD evaluation has been run on 100,000 flows; a new full retraining run has not been completed on this machine. The PGD scripts derive from Luqman's `falsification_luqman_pt1` branch at `0929831`; prior branch results are not presented as results for this model.
 
 ## GPU support
 

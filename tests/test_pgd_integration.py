@@ -1,4 +1,9 @@
-﻿import json, os, shutil, subprocess, sys, tempfile, unittest
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import json, os, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 import hashlib
 import joblib
@@ -12,16 +17,16 @@ from sklearn.metrics import confusion_matrix
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from pre_processing.preprocess import FEATURE_COLUMNS, NUMERICAL_COLUMNS, CATEGORICAL_COLUMNS, BOOLEAN_COLUMNS
-from falsification_luqman.train_surrogate import MLP
+from scripts.train_surrogate import MLP
 
 class IntegrationTest(unittest.TestCase):
  def test_pgd_against_lightgbm(self):
   with tempfile.TemporaryDirectory(dir=ROOT,prefix='.pgd-test-') as temp:
-   root=Path(temp); (root/'falsification_luqman').mkdir(); (root/'pre_processing').mkdir(); (root/'Model').mkdir()
+   root=Path(temp); (root/'scripts').mkdir(); (root/'src'/'pre_processing').mkdir(parents=True); (root/'src'/'Model').mkdir(); (root/'falsification_luqman').mkdir()
    for name in ('attack_pgd_test_100k.py','select_test_candidates_100k.py','evaluate_lightgbm.py'):
-    shutil.copy2(ROOT/'falsification_luqman'/name,root/'falsification_luqman'/name)
-   shutil.copy2(ROOT/'pre_processing'/'preprocess.py',root/'pre_processing'/'preprocess.py')
-   shutil.copy2(ROOT/'Model'/'baseline.py',root/'Model'/'baseline.py')
+    shutil.copy2(ROOT/'scripts'/name,root/'scripts'/name)
+   shutil.copy2(ROOT/'src'/'pre_processing'/'preprocess.py',root/'src'/'pre_processing'/'preprocess.py')
+   shutil.copy2(ROOT/'src'/'Model'/'baseline.py',root/'src'/'Model'/'baseline.py')
    n=80; raw=pd.DataFrame({c:np.arange(n,dtype=float)+1 for c in NUMERICAL_COLUMNS})
    raw['src_port']=np.arange(n)+1000;raw['dst_port']=80;raw['src_pkts']=np.arange(n)+1;raw['src_bytes']=(np.arange(n)+1)*10;raw['src_ip_bytes']=raw['src_bytes']+raw['src_pkts']*40
    scaled=raw[NUMERICAL_COLUMNS].copy()
@@ -52,7 +57,7 @@ class IntegrationTest(unittest.TestCase):
    (out/'Raw_DATASET'/'constraints.json').write_text(json.dumps(constraints))
    env=os.environ.copy();env['PGD_SAMPLE_SIZE']='10';env['OMP_NUM_THREADS']='1'
    for script,args in [('select_test_candidates_100k.py',[]),('attack_pgd_test_100k.py',['0.5']),('evaluate_lightgbm.py',['0.5'])]:
-    p=subprocess.run([sys.executable,str(root/'falsification_luqman'/script),*args],cwd=root,env=env,capture_output=True,text=True,timeout=120)
+    p=subprocess.run([sys.executable,str(root/'scripts'/script),*args],cwd=root,env=env,capture_output=True,text=True,timeout=120)
     self.assertEqual(p.returncode,0,f'{script}:\n{p.stdout}\n{p.stderr}')
    report=json.loads((out/'Raw_DATASET'/'attack_100k'/'lightgbm_eps_0p50_results.json').read_text())
    self.assertEqual(report['candidates'],10);self.assertEqual(report['selected_attack_accuracy_before'],1)

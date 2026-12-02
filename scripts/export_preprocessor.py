@@ -2,7 +2,7 @@
 from pathlib import Path
 import sys
 ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT))
+sys.path.insert(0,str(ROOT / "src"))
 import joblib
 from pre_processing.preprocess import BOOLEAN_COLUMNS,CATEGORICAL_COLUMNS,FEATURE_COLUMNS,NUMERICAL_COLUMNS
 from Model.preprocessor_artifact import preprocessing_artifact

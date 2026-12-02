@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_COLUMNS = """
 ts src_ip src_port dst_ip dst_port proto service duration src_bytes dst_bytes
 conn_state missed_bytes src_pkts src_ip_bytes dst_pkts dst_ip_bytes dns_query

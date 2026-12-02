@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 
 def preprocessing_artifact():
     original=ROOT/'data_split'/'Raw_DATASET'/'preprocessor.joblib'
@@ -12,7 +12,7 @@ def preprocessing_artifact():
     rebuilt=ROOT/'model_results'/'Raw_DATASET'/'preprocessor.joblib'
     manifest=rebuilt.with_name('preprocessor_reconstruction.json')
     if not rebuilt.is_file() or not manifest.is_file():
-        raise FileNotFoundError('Missing fitted preprocessing settings and verified reconstruction. Run falsification_luqman/reconstruct_preprocessor.py first.')
+        raise FileNotFoundError('Missing fitted preprocessing settings and verified reconstruction. Run scripts/reconstruct_preprocessor.py first.')
     report=json.loads(manifest.read_text(encoding='utf-8'))
     if hashlib.sha256(rebuilt.read_bytes()).hexdigest()!=report.get('preprocessor_sha256'):
         raise ValueError('Reconstructed preprocessor has changed; do not use it.')

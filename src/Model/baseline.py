@@ -4,7 +4,7 @@ import hashlib
 import json
 import numpy as np
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 
 def verified_baseline():
     model=ROOT/'model_results'/'Raw_DATASET'/'lightgbm_model.joblib'
@@ -22,4 +22,4 @@ def verified_baseline():
         rows=report.get('final_test_rows',report.get('test_rows'))
         if matrix.shape==(2,2) and not (matrix<0).any() and int(matrix.sum())==rows and rows>0:
             return matrix,path
-    raise ValueError('Current model and test files have no matching baseline report. Run falsification_luqman/verify_existing_model.py first.')
+    raise ValueError('Current model and test files have no matching baseline report. Run scripts/verify_existing_model.py first.')

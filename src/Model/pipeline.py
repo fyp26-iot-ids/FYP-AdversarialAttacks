@@ -24,7 +24,7 @@ from sklearn.metrics import (
 )
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 SPLIT_DIR = PROJECT_ROOT / "data_split"
 TARGET_COLUMN = "label"
 SEED = 42

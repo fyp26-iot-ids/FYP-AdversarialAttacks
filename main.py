@@ -5,6 +5,8 @@ from pathlib import Path
 import subprocess
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+
 from Model.pipeline import run as train_model
 from Model.preprocessor_artifact import preprocessing_artifact
 from Model.baseline import verified_baseline
@@ -56,6 +58,6 @@ def main():
     env=os.environ.copy(); env['PGD_SAMPLE_SIZE']=str(args.sample_size)
     for name,extra in [('export_preprocessor.py',[]),('build_constraints.py',[]),('train_surrogate.py',[]),('select_test_candidates_100k.py',[]),('attack_pgd_test_100k.py',[str(args.epsilon)]),('evaluate_lightgbm.py',[str(args.epsilon)])]:
         print(f'\n--- {name} ---',flush=True)
-        subprocess.run([sys.executable,'-u',str(PROJECT_ROOT/'falsification_luqman'/name),*extra],cwd=PROJECT_ROOT,env=env,check=True)
+        subprocess.run([sys.executable,'-u',str(PROJECT_ROOT/'scripts'/name),*extra],cwd=PROJECT_ROOT,env=env,check=True)
 
 if __name__=='__main__': main()
