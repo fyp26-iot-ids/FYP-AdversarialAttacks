@@ -3,10 +3,14 @@
 from pathlib import Path
 import json
 import gc
+import hashlib
+import os
+import tempfile
 
 import numpy as np
 import pandas as pd
 import joblib
+from Model.preprocessor_artifact import preprocessing_artifact
 from lightgbm import LGBMClassifier
 from sklearn.metrics import (
     accuracy_score,
@@ -220,8 +224,24 @@ def train_dataset(name: str, dataset_dir: Path):
     result_dir = PROJECT_ROOT / "model_results" / dataset_dir.name
     result_dir.mkdir(parents=True, exist_ok=True)
     joblib.dump(model, result_dir / "lightgbm_model.joblib")
+    preprocessor_path = preprocessing_artifact() if dataset_dir.name == "Raw_DATASET" else dataset_dir / "preprocessor.joblib"
+    if preprocessor_path.is_file():
+        # Publish the model and its matching preprocessing as one atomic artifact.
+        bundle = {"version": 1, "model": model,
+                  "preprocessor": joblib.load(preprocessor_path),
+                  "feature_names": feature_names}
+        with tempfile.NamedTemporaryFile(dir=result_dir, suffix=".joblib", delete=False) as temp:
+            bundle_temp = Path(temp.name)
+        try:
+            joblib.dump(bundle, bundle_temp)
+            os.replace(bundle_temp, result_dir / "detector.joblib")
+        finally:
+            bundle_temp.unlink(missing_ok=True)
     report = {
         "dataset": name,
+        "model_sha256": hashlib.sha256((result_dir / "lightgbm_model.joblib").read_bytes()).hexdigest(),
+        "test_files": [{"name": p.name, "size": p.stat().st_size, "mtime_ns": p.stat().st_mtime_ns}
+                       for p in sorted(test_dir.glob('*.csv'))],
         "train_rows_for_cv": int(train_rows),
         "validation_rows_added_for_final_fit": int(validation_rows),
         "final_test_rows": int(len(y_test)),
@@ -239,7 +259,7 @@ def train_dataset(name: str, dataset_dir: Path):
 
 def run(dataset_names: list[str] | None = None) -> list[LGBMClassifier]:
     datasets = [
-        ("Raw_DATASET", "Raw_DATASET (NF-UNSW-NB15)"),
+        ("Raw_DATASET", "Raw_DATASET"),
         ("Raw_DATASET2", "Raw_DATASET2 (Zeek network chunks)"),
     ]
     if dataset_names is not None:

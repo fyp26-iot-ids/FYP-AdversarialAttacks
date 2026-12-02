@@ -1,0 +1,27 @@
+{
+  "detector": "LightGBM",
+  "gradient_model": "MLP surrogate",
+  "baseline_report": "C:\\Users\\VICTUS\\Desktop\\University\\FYP\\FYP-AdversarialAttacks\\falsification_luqman\\results\\Raw_DATASET\\existing_model_verification.json",
+  "candidates": 100000,
+  "true_label": 1,
+  "threshold": 0.5,
+  "epsilon": 0.5,
+  "selected_before": {
+    "true_positive": 100000,
+    "false_negative": 0,
+    "attack_accuracy": 1.0
+  },
+  "selected_after": {
+    "true_positive": 48662,
+    "false_negative": 51338,
+    "attack_accuracy": 0.48662000000000005
+  },
+  "evasion_successes": 51338,
+  "evasion_success_rate": 0.51338,
+  "selected_attack_accuracy_before": 1.0,
+  "selected_attack_accuracy_after": 0.48662000000000005,
+  "full_test_rows": 3338995,
+  "full_test_accuracy_before": 0.8686739572835539,
+  "full_test_accuracy_after_replacing_selected_rows": 0.8532986722052593,
+  "interpretation": "Selected accuracy is attack recall on originally true-positive attack rows. Full-test after accuracy replaces only those selected predictions with adversarial predictions; all other predictions are unchanged. A feature-space change does not by itself prove a realizable network attack."
+}

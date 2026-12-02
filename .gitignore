@@ -4,3 +4,5 @@ __pycache__/
 *.csv
 model_results/
 ~$*
+falsification_luqman/results/
+preprocessed_files/

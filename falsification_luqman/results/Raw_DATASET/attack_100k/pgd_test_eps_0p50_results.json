@@ -1,0 +1,80 @@
+{
+  "data": "ToN_IoT held-out test candidates only",
+  "model": "Chronological train+validation MLP",
+  "attack": "Constrained numeric PGD held-out evaluation",
+  "config": {
+    "steps": 20,
+    "alpha": 0.05,
+    "epsilon_shared_prepared_units": 0.5,
+    "threshold": 0.5,
+    "direct_features": [
+      "src_port",
+      "dst_port",
+      "duration",
+      "src_bytes",
+      "src_pkts",
+      "src_ip_bytes"
+    ],
+    "dns_and_http_fields": "locked in this pilot"
+  },
+  "selected_correctly_detected_attacks": 100000,
+  "evasion_successes": 31751,
+  "evasion_success_rate": 0.31751,
+  "mlp_attack_recall_before_on_selected": 0.76136,
+  "mlp_attack_recall_after_on_selected": 0.44385,
+  "mean_original_score": 0.7526226043701172,
+  "mean_adversarial_score": 0.4859278202056885,
+  "mean_direct_features_changed": 4.39997,
+  "dependency_eligible_rows": 73225,
+  "canonical_prepared_value_max_shift": 0.0,
+  "canonical_model_score_max_shift": 0.0,
+  "constraint_violations": {
+    "negative_value_violations": 0,
+    "range_violations": 0,
+    "integer_violations": 0,
+    "locked_feature_violations": 0,
+    "byte_lock_violations": 0,
+    "dependency_violations": 0,
+    "destination_port_rule_violations": 0,
+    "independent_epsilon_violations": 0,
+    "total": 0
+  },
+  "per_type": {
+    "backdoor": {
+      "selected": 19155,
+      "evasion_successes": 0,
+      "evasion_success_rate": 0.0,
+      "mean_original_score": 0.9900075197219849,
+      "mean_adversarial_score": 0.9825251698493958
+    },
+    "mitm": {
+      "selected": 15,
+      "evasion_successes": 1,
+      "evasion_success_rate": 0.06666666666666667,
+      "mean_original_score": 0.20233039557933807,
+      "mean_adversarial_score": 0.1411137878894806
+    },
+    "password": {
+      "selected": 12910,
+      "evasion_successes": 2907,
+      "evasion_success_rate": 0.2251742835011619,
+      "mean_original_score": 0.9941863417625427,
+      "mean_adversarial_score": 0.7265874147415161
+    },
+    "ransomware": {
+      "selected": 1463,
+      "evasion_successes": 135,
+      "evasion_success_rate": 0.09227614490772386,
+      "mean_original_score": 0.8488256931304932,
+      "mean_adversarial_score": 0.7025424242019653
+    },
+    "xss": {
+      "selected": 66457,
+      "evasion_successes": 28708,
+      "evasion_success_rate": 0.43197857261086114,
+      "mean_original_score": 0.6352807283401489,
+      "mean_adversarial_score": 0.2913512885570526
+    }
+  },
+  "interpretation_limit": "Candidates are LightGBM true positives; evasion here requires the MLP to change from attack to normal. The run uses the configured PGD budget; it does not establish network-level feasibility."
+}

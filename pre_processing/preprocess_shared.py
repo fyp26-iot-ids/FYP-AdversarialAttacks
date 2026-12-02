@@ -4,6 +4,7 @@ from contextlib import ExitStack
 from pathlib import Path
 import os
 import tempfile
+import joblib
 
 import numpy as np
 import pandas as pd
@@ -25,10 +26,10 @@ from pre_processing.preprocess import (
 
 RAW_DATA_DIR = PROJECT_ROOT / "Raw_DATASET"
 RAW_DATA2_DIR = PROJECT_ROOT / "Raw_DATASET2"
-DATA_SPLIT_DIR = PROJECT_ROOT / "data_split"
+DATA_SPLIT_DIR = PROJECT_ROOT / "preprocessed_files"
 SPLIT_NAMES = ("train", "validation", "test")
 SEED = 42
-CHUNK_SIZE = 200_000
+CHUNK_SIZE = 50_000
 PORT_COLUMNS = {"src_port", "dst_port"}
 LOG_COLUMNS = [column for column in NUMERICAL_COLUMNS if column not in PORT_COLUMNS]
 NF_TARGET_COLUMNS = {"Label", "Attack"}
@@ -312,7 +313,9 @@ def run_zeek_pipeline(raw_paths: list[Path], output_dir: Path) -> Path:
     # These files are consecutive time chunks. Keep whole files in one split,
     # so a chunk cannot contribute related records to both train and test.
     n = len(raw_paths)
-    train_end = max(1, int(n * 0.70))
+    if n < 3:
+        raise ValueError("At least three chronological source files are required")
+    train_end = max(1, min(n - 2, int(n * 0.70)))
     validation_end = max(train_end + 1, int(n * 0.85))
     validation_end = min(validation_end, n - 1)
     paths_by_split = {
@@ -352,6 +355,9 @@ def run_zeek_pipeline(raw_paths: list[Path], output_dir: Path) -> Path:
             }[split_name]
             write_processed(paths, stage / split_name, processor, lower, upper)
 
+        # The exact fitted transforms must travel with the trained model for inference.
+        joblib.dump(processor, stage / "preprocessor.joblib")
+
         backup = Path(temp_name) / "previous_data_split"
         moved_old = False
         if output_dir.exists():
@@ -363,7 +369,7 @@ def run_zeek_pipeline(raw_paths: list[Path], output_dir: Path) -> Path:
             if moved_old and backup.exists():
                 os.replace(backup, output_dir)
             raise
-    print(f"[pipeline] prepared Raw_DATASET2 in {output_dir}", flush=True)
+    print(f"[pipeline] prepared Zeek CSVs in {output_dir}", flush=True)
     return output_dir
 
 

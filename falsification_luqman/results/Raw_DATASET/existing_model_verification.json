@@ -1,0 +1,43 @@
+{
+  "model_sha256": "efcbbc4f75d67b348e1919967c96c01d9794c3ef997d51ff9907ee2c11128d33",
+  "test_files": [
+    {
+      "name": "Network_dataset_20.csv",
+      "bytes": 280732821,
+      "mtime_ns": 1795356876898346800
+    },
+    {
+      "name": "Network_dataset_21.csv",
+      "bytes": 278290254,
+      "mtime_ns": 1795356919792778100
+    },
+    {
+      "name": "Network_dataset_22.csv",
+      "bytes": 283298299,
+      "mtime_ns": 1795356960031749900
+    },
+    {
+      "name": "Network_dataset_23.csv",
+      "bytes": 97862416,
+      "mtime_ns": 1795356973139934600
+    }
+  ],
+  "test_rows": 3338995,
+  "threshold": 0.5,
+  "confusion_matrix_labels_0_1": [
+    [
+      246187,
+      57764
+    ],
+    [
+      380733,
+      2654311
+    ]
+  ],
+  "accuracy": 0.8686739572835539,
+  "true_negative": 246187,
+  "false_positive": 57764,
+  "false_negative": 380733,
+  "true_positive": 2654311,
+  "note": "Scored existing saved model only; this does not retrain or evaluate PGD."
+}

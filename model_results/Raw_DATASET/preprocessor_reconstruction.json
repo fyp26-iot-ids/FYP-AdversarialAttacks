@@ -1,0 +1,191 @@
+{
+  "method": "training-only reconstruction",
+  "raw_training_files": [
+    {
+      "name": "Network_dataset_1.csv",
+      "bytes": 146725605,
+      "mtime_ns": 1789904457291141100
+    },
+    {
+      "name": "Network_dataset_2.csv",
+      "bytes": 145496506,
+      "mtime_ns": 1790139240000000000
+    },
+    {
+      "name": "Network_dataset_3.csv",
+      "bytes": 145618265,
+      "mtime_ns": 1790139300000000000
+    },
+    {
+      "name": "Network_dataset_4.csv",
+      "bytes": 145220077,
+      "mtime_ns": 1790139360000000000
+    },
+    {
+      "name": "Network_dataset_5.csv",
+      "bytes": 145230697,
+      "mtime_ns": 1790139360000000000
+    },
+    {
+      "name": "Network_dataset_6.csv",
+      "bytes": 165814042,
+      "mtime_ns": 1790139420000000000
+    },
+    {
+      "name": "Network_dataset_7.csv",
+      "bytes": 147175352,
+      "mtime_ns": 1790139480000000000
+    },
+    {
+      "name": "Network_dataset_8.csv",
+      "bytes": 146639523,
+      "mtime_ns": 1790139540000000000
+    },
+    {
+      "name": "Network_dataset_9.csv",
+      "bytes": 146509873,
+      "mtime_ns": 1793767680000000000
+    },
+    {
+      "name": "Network_dataset_10.csv",
+      "bytes": 146536008,
+      "mtime_ns": 1793767020000000000
+    },
+    {
+      "name": "Network_dataset_11.csv",
+      "bytes": 148428210,
+      "mtime_ns": 1793767080000000000
+    },
+    {
+      "name": "Network_dataset_12.csv",
+      "bytes": 153629818,
+      "mtime_ns": 1793767140000000000
+    },
+    {
+      "name": "Network_dataset_13.csv",
+      "bytes": 151016885,
+      "mtime_ns": 1793767140000000000
+    },
+    {
+      "name": "Network_dataset_14.csv",
+      "bytes": 153329384,
+      "mtime_ns": 1793767200000000000
+    },
+    {
+      "name": "Network_dataset_15.csv",
+      "bytes": 153194923,
+      "mtime_ns": 1793767260000000000
+    },
+    {
+      "name": "Network_dataset_16.csv",
+      "bytes": 153017885,
+      "mtime_ns": 1793767320000000000
+    }
+  ],
+  "prepared_training_files": [
+    {
+      "name": "Network_dataset_1.csv",
+      "bytes": 289257933,
+      "mtime_ns": 1795356084011564800
+    },
+    {
+      "name": "Network_dataset_2.csv",
+      "bytes": 289589950,
+      "mtime_ns": 1795356128592025200
+    },
+    {
+      "name": "Network_dataset_3.csv",
+      "bytes": 290765147,
+      "mtime_ns": 1795356169006156100
+    },
+    {
+      "name": "Network_dataset_4.csv",
+      "bytes": 290765148,
+      "mtime_ns": 1795356212098819300
+    },
+    {
+      "name": "Network_dataset_5.csv",
+      "bytes": 290852002,
+      "mtime_ns": 1795356252873884400
+    },
+    {
+      "name": "Network_dataset_6.csv",
+      "bytes": 290272974,
+      "mtime_ns": 1795356294293117000
+    },
+    {
+      "name": "Network_dataset_7.csv",
+      "bytes": 289198109,
+      "mtime_ns": 1795356334306350100
+    },
+    {
+      "name": "Network_dataset_8.csv",
+      "bytes": 286369227,
+      "mtime_ns": 1795356378342609100
+    },
+    {
+      "name": "Network_dataset_9.csv",
+      "bytes": 285399736,
+      "mtime_ns": 1795356422299796900
+    },
+    {
+      "name": "Network_dataset_10.csv",
+      "bytes": 285452439,
+      "mtime_ns": 1795356460845205800
+    },
+    {
+      "name": "Network_dataset_11.csv",
+      "bytes": 285433465,
+      "mtime_ns": 1795356500280332000
+    },
+    {
+      "name": "Network_dataset_12.csv",
+      "bytes": 283032783,
+      "mtime_ns": 1795356541742795800
+    },
+    {
+      "name": "Network_dataset_13.csv",
+      "bytes": 282258629,
+      "mtime_ns": 1795356585583165400
+    },
+    {
+      "name": "Network_dataset_14.csv",
+      "bytes": 281815455,
+      "mtime_ns": 1795356628321807200
+    },
+    {
+      "name": "Network_dataset_15.csv",
+      "bytes": 281814916,
+      "mtime_ns": 1795356670087618600
+    },
+    {
+      "name": "Network_dataset_16.csv",
+      "bytes": 281840107,
+      "mtime_ns": 1795356709494695300
+    }
+  ],
+  "sample_checks": [
+    {
+      "file": "Network_dataset_1.csv",
+      "rows": 5000,
+      "max_abs_difference": 2.842170943040401e-14
+    },
+    {
+      "file": "Network_dataset_6.csv",
+      "rows": 5000,
+      "max_abs_difference": 3.552713678800501e-15
+    },
+    {
+      "file": "Network_dataset_11.csv",
+      "rows": 5000,
+      "max_abs_difference": 4.440892098500626e-15
+    },
+    {
+      "file": "Network_dataset_15.csv",
+      "rows": 5000,
+      "max_abs_difference": 1.4210854715202004e-14
+    }
+  ],
+  "preprocessor_sha256": "f5f8a3155d59afd2cbf9d8983fd7277b21f8fc7680e9a23c974f643f234e38aa",
+  "limitation": "Sample comparisons do not prove equality for every row."
+}

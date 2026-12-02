@@ -1,0 +1,54 @@
+{
+  "dataset": "Raw_DATASET (NF-UNSW-NB15)",
+  "train_rows_for_cv": 16000376,
+  "validation_rows_added_for_final_fit": 2999650,
+  "final_test_rows": 3338995,
+  "best_parameters": {
+    "objective": "binary",
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": -1,
+    "subsample_freq": 1,
+    "num_leaves": 31,
+    "max_depth": 7,
+    "min_child_samples": 100,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 2.0
+  },
+  "cv_metrics": {
+    "accuracy": 0.8492118079776443,
+    "balanced_accuracy": 0.9118701014168076,
+    "precision": 0.9983518249904229,
+    "recall": 0.8448989990504738,
+    "f1": 0.902304457819634,
+    "roc_auc": 0.978369800637141,
+    "pr_auc": 0.998773004062582,
+    "fpr": 0.02115879621685863,
+    "fnr": 0.155101000949526
+  },
+  "test_metrics": {
+    "accuracy": 0.8686739572835539,
+    "balanced_accuracy": 0.8422552911203149,
+    "precision": 0.9787011789865693,
+    "recall": 0.8745543721936156,
+    "f1": 0.9237014232696417,
+    "roc_auc": 0.9150667993772706,
+    "pr_auc": 0.9894899843599659,
+    "fpr": 0.19004378995298585,
+    "fnr": 0.12544562780638435
+  },
+  "test_confusion_matrix_labels_0_1": [
+    [
+      246187,
+      57764
+    ],
+    [
+      380733,
+      2654311
+    ]
+  ]
+}
