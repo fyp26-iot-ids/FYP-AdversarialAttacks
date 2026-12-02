@@ -1,0 +1,79 @@
+{
+  "data": "ToN_IoT held-out test candidates only",
+  "model": "Chronological train+validation MLP",
+  "attack": "Constrained numeric PGD held-out evaluation",
+  "config": {
+    "steps": 20,
+    "alpha": 0.05,
+    "epsilon_shared_prepared_units": 0.1,
+    "threshold": 0.5,
+    "direct_features": [
+      "src_port",
+      "dst_port",
+      "duration",
+      "src_bytes",
+      "src_pkts",
+      "src_ip_bytes"
+    ],
+    "dns_and_http_fields": "locked in this pilot"
+  },
+  "selected_correctly_detected_attacks": 100000,
+  "evasion_successes": 11365,
+  "evasion_success_rate": 0.11365,
+  "attack_recall_before_on_selected": 1.0,
+  "attack_recall_after_on_selected": 0.88635,
+  "mean_original_score": 0.9348999857902527,
+  "mean_adversarial_score": 0.8659517765045166,
+  "mean_direct_features_changed": 4.37855,
+  "dependency_eligible_rows": 72127,
+  "canonical_prepared_value_max_shift": 0.0,
+  "canonical_model_score_max_shift": 0.0,
+  "constraint_violations": {
+    "negative_value_violations": 0,
+    "range_violations": 0,
+    "integer_violations": 0,
+    "locked_feature_violations": 0,
+    "byte_lock_violations": 0,
+    "dependency_violations": 0,
+    "destination_port_rule_violations": 0,
+    "total": 0
+  },
+  "per_type": {
+    "backdoor": {
+      "selected": 19808,
+      "evasion_successes": 0,
+      "evasion_success_rate": 0.0,
+      "mean_original_score": 0.9881591796875,
+      "mean_adversarial_score": 0.9464966058731079
+    },
+    "mitm": {
+      "selected": 23,
+      "evasion_successes": 5,
+      "evasion_success_rate": 0.21739130434782608,
+      "mean_original_score": 0.8194473385810852,
+      "mean_adversarial_score": 0.6892278790473938
+    },
+    "password": {
+      "selected": 13436,
+      "evasion_successes": 431,
+      "evasion_success_rate": 0.032077999404584695,
+      "mean_original_score": 0.9819732308387756,
+      "mean_adversarial_score": 0.9522648453712463
+    },
+    "ransomware": {
+      "selected": 1925,
+      "evasion_successes": 55,
+      "evasion_success_rate": 0.02857142857142857,
+      "mean_original_score": 0.8959560990333557,
+      "mean_adversarial_score": 0.8685618042945862
+    },
+    "xss": {
+      "selected": 64808,
+      "evasion_successes": 10874,
+      "evasion_success_rate": 0.16778792741636836,
+      "mean_original_score": 0.9100602865219116,
+      "mean_adversarial_score": 0.8234246969223022
+    }
+  },
+  "interpretation_limit": "Denominator is correctly detected held-out test attacks only. All three attack configurations were frozen using validation data before this evaluation."
+}
