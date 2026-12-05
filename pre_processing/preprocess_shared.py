@@ -308,7 +308,7 @@ def run_nf_unsw_pipeline(path: Path, output_dir: Path) -> Path:
 
 def run_zeek_pipeline(raw_paths: list[Path], output_dir: Path) -> Path:
     """Prepare Zeek files as chronological source-file groups."""
-    raw_paths = sorted(raw_paths, key=lambda path: int(path.stem.rsplit("_", 1)[-1]))
+    raw_paths = sorted(raw_paths, key=lambda path: int(path.stem.rsplit("_", 1)[-1].removesuffix("(in)")))
     # These files are consecutive time chunks. Keep whole files in one split,
     # so a chunk cannot contribute related records to both train and test.
     n = len(raw_paths)
@@ -338,6 +338,7 @@ def run_zeek_pipeline(raw_paths: list[Path], output_dir: Path) -> Path:
     }
 
     output_dir = Path(output_dir)
+    output_dir.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".zeek-pipeline-", dir=PROJECT_ROOT) as temp_name:
         stage = Path(temp_name) / "data_split"
         processor = SharedPreprocessor()

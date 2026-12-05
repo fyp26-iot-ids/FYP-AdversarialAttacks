@@ -1,0 +1,109 @@
+{
+  "ranges": [
+    {
+      "file": "Network_dataset_1.csv",
+      "start": 0,
+      "end": 1000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_10.csv",
+      "start": 1000000,
+      "end": 2000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_11.csv",
+      "start": 2000000,
+      "end": 3000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_12.csv",
+      "start": 3000000,
+      "end": 4000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_13.csv",
+      "start": 4000000,
+      "end": 5000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_14.csv",
+      "start": 5000000,
+      "end": 6000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_15.csv",
+      "start": 6000000,
+      "end": 7000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_16.csv",
+      "start": 7000000,
+      "end": 8000000,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_17.csv",
+      "start": 8000000,
+      "end": 8000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_2.csv",
+      "start": 8000376,
+      "end": 9000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_3.csv",
+      "start": 9000376,
+      "end": 10000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_4.csv",
+      "start": 10000376,
+      "end": 11000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_5.csv",
+      "start": 11000376,
+      "end": 12000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_6.csv",
+      "start": 12000376,
+      "end": 13000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_7.csv",
+      "start": 13000376,
+      "end": 14000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_8.csv",
+      "start": 14000376,
+      "end": 15000376,
+      "raw_rows_scanned": 1000000
+    },
+    {
+      "file": "Network_dataset_9.csv",
+      "start": 15000376,
+      "end": 16000376,
+      "raw_rows_scanned": 1000000
+    }
+  ],
+  "cache_row_index": "zero-based index into fold_assignments.npy",
+  "source_row_index": "zero-based CSV data-row index from source_row_ids.npy",
+  "fold_semantics": "For fold k, validation is assignment==k; training is other folds; outer validation and final test excluded."
+}

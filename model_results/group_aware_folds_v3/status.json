@@ -1,0 +1,21 @@
+{
+  "state": "stopped_overlap_remaining",
+  "correction_passes": 1,
+  "zero_overlap": false,
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "fold_matching_vectors": [
+    5,
+    0,
+    1,
+    0,
+    0
+  ],
+  "runtime_minutes": 56.076469031667024,
+  "historical_size_mtime_unchanged": true
+}

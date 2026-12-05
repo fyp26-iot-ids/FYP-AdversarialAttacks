@@ -1,0 +1,20 @@
+{
+  "fold": 5,
+  "unique_matching_vectors": 0,
+  "affected_validation_normal": 0,
+  "affected_validation_attack": 0,
+  "matching_vectors_with_conflicting_labels": 0,
+  "training_rows": 12800300,
+  "validation_rows": 3200076,
+  "affected_validation_rows": 0,
+  "normal_percent": 0.0,
+  "attack_percent": 0.0,
+  "preexisting_cross_fold_clean_groups": 0,
+  "collision_origin": "Any cross-fold final equality is introduced by preprocessing/float32 representation; individual transformation causes not decomposed.",
+  "runtime_seconds": 614.8846680000424,
+  "resources": {
+    "peak_sampled_rss_mib": 251.140625,
+    "minimum_available_mib": 2778.22265625,
+    "windows_peak_working_set_mib": 251.14453125
+  }
+}

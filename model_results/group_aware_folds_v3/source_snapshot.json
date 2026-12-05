@@ -1,0 +1,1498 @@
+{
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\assign.py": [
+    18511,
+    1795967821914587700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\assignment_report.md": [
+    11285,
+    1795969130300498900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\fold_assignments.npy": [
+    16000504,
+    1795968508413160400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\fold_counts.csv": [
+    580,
+    1795969130302493100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog_layout.json": [
+    15377,
+    1795968494461668000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_class_counts.npy": [
+    91152920,
+    1795968067975494500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_fold.npy": [
+    11394227,
+    1795968494480998400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\largest_groups_assignments.json": [
+    10150,
+    1795969082405556400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\method.json": [
+    1422,
+    1795967851836201900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\mixed_label_groups.json": [
+    7782,
+    1795968508380259700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\row_group_ids.npy": [
+    64001632,
+    1795968067844751200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\source_file_ranges.json": [
+    2664,
+    1795969089757667700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\source_row_ids.npy": [
+    64001632,
+    1795969089732196100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\source_snapshot.json": [
+    14234,
+    1795967851648644600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\status.json": [
+    100,
+    1795969092089880700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\test_results.json": [
+    97,
+    1795967851582924700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\validation_report.json": [
+    3877,
+    1795969091823669500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\000.bin": [
+    17022336,
+    1795968071958775000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\001.bin": [
+    17036352,
+    1795968074577363200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\002.bin": [
+    17107200,
+    1795968076710013600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\003.bin": [
+    17063040,
+    1795968079046291500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\004.bin": [
+    16978752,
+    1795968079891092300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\005.bin": [
+    17113920,
+    1795968082527836600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\006.bin": [
+    17191296,
+    1795968084898747600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\007.bin": [
+    17027520,
+    1795968088039631300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\008.bin": [
+    17120448,
+    1795968093343319500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\009.bin": [
+    17202816,
+    1795968095988852300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\010.bin": [
+    16997952,
+    1795968099010202800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\011.bin": [
+    17106240,
+    1795968100422182100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\012.bin": [
+    17169984,
+    1795968102920596500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\013.bin": [
+    17137152,
+    1795968103756092300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\014.bin": [
+    17025792,
+    1795968106301202800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\015.bin": [
+    17007360,
+    1795968108436714500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\016.bin": [
+    17192832,
+    1795968110346547700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\017.bin": [
+    17118528,
+    1795968112853674200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\018.bin": [
+    17110656,
+    1795968115138342800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\019.bin": [
+    17048448,
+    1795968119571283500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\020.bin": [
+    17040576,
+    1795968121851309100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\021.bin": [
+    17055936,
+    1795968124804031000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\022.bin": [
+    17130240,
+    1795968127387021700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\023.bin": [
+    17165568,
+    1795968130105640400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\024.bin": [
+    17134656,
+    1795968132439175200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\025.bin": [
+    17151744,
+    1795968135842744100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\026.bin": [
+    17023104,
+    1795968138553789600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\027.bin": [
+    17127360,
+    1795968141313736900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\028.bin": [
+    17022144,
+    1795968144317978000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\029.bin": [
+    17065536,
+    1795968147318189500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\030.bin": [
+    17114688,
+    1795968149165509100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\031.bin": [
+    17023680,
+    1795968151617724600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\032.bin": [
+    17052096,
+    1795968153605616300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\033.bin": [
+    17093376,
+    1795968156805293600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\034.bin": [
+    17065536,
+    1795968158968141700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\035.bin": [
+    17058240,
+    1795968160682941600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\036.bin": [
+    16990464,
+    1795968162671763800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\037.bin": [
+    17095104,
+    1795968165630328900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\038.bin": [
+    17142144,
+    1795968169801667900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\039.bin": [
+    17107968,
+    1795968173647611600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\040.bin": [
+    17004288,
+    1795968175950068300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\041.bin": [
+    17093376,
+    1795968178281424100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\042.bin": [
+    17081664,
+    1795968183764485600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\043.bin": [
+    17093760,
+    1795968187071262700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\044.bin": [
+    17075520,
+    1795968188972338100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\045.bin": [
+    17014080,
+    1795968192499952900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\046.bin": [
+    17039424,
+    1795968196085337000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\047.bin": [
+    17169216,
+    1795968198303513100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\048.bin": [
+    17114112,
+    1795968203220339900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\049.bin": [
+    17295552,
+    1795968206302329500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\050.bin": [
+    17096640,
+    1795968209608514400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\051.bin": [
+    17059776,
+    1795968213143254500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\052.bin": [
+    17032320,
+    1795968217199319300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\053.bin": [
+    17156928,
+    1795968219183037600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\054.bin": [
+    17163456,
+    1795968221964006200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\055.bin": [
+    17074752,
+    1795968223617338500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\056.bin": [
+    17119296,
+    1795968228165896500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\057.bin": [
+    17083776,
+    1795968232061596800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\058.bin": [
+    17067264,
+    1795968234380496900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\059.bin": [
+    17025408,
+    1795968237283302700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\060.bin": [
+    17129664,
+    1795968241398051700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\061.bin": [
+    17172480,
+    1795968246447225400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\062.bin": [
+    16950912,
+    1795968247908743300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\063.bin": [
+    17181888,
+    1795968250408877700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\064.bin": [
+    17152320,
+    1795968254969188300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\065.bin": [
+    17130432,
+    1795968258934225900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\066.bin": [
+    17103168,
+    1795968262133230900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\067.bin": [
+    17097792,
+    1795968264495427000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\068.bin": [
+    17056896,
+    1795968268178929600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\069.bin": [
+    17174976,
+    1795968271692367600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\070.bin": [
+    17063424,
+    1795968275208960800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\071.bin": [
+    17148864,
+    1795968278974854900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\072.bin": [
+    17065536,
+    1795968283761490400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\073.bin": [
+    17059392,
+    1795968286431811900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\074.bin": [
+    17045568,
+    1795968290406762500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\075.bin": [
+    17215104,
+    1795968295439777500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\076.bin": [
+    17052672,
+    1795968300009445800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\077.bin": [
+    17043456,
+    1795968304090690000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\078.bin": [
+    17031936,
+    1795968306354252400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\079.bin": [
+    17016384,
+    1795968311675446800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\080.bin": [
+    17081856,
+    1795968315920146200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\081.bin": [
+    17119488,
+    1795968321522993400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\082.bin": [
+    17100672,
+    1795968324617070000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\083.bin": [
+    17090880,
+    1795968327675540700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\084.bin": [
+    17088768,
+    1795968333943410500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\085.bin": [
+    17021760,
+    1795968338153297500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\086.bin": [
+    17066496,
+    1795968341980679200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\087.bin": [
+    17095104,
+    1795968346313349200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\088.bin": [
+    17069184,
+    1795968348598892100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\089.bin": [
+    17026944,
+    1795968351898677500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\090.bin": [
+    17194752,
+    1795968353663878300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\091.bin": [
+    17095296,
+    1795968356748001800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\092.bin": [
+    17152896,
+    1795968359784485100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\093.bin": [
+    17044416,
+    1795968364230364800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\094.bin": [
+    17019456,
+    1795968367114133400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\095.bin": [
+    17120448,
+    1795968371797404800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\096.bin": [
+    17102784,
+    1795968376213752900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\097.bin": [
+    17112576,
+    1795968380461541800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\098.bin": [
+    16968000,
+    1795968384992897000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\099.bin": [
+    17115456,
+    1795968389593056600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\100.bin": [
+    17062080,
+    1795968393508325900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\101.bin": [
+    17079360,
+    1795968396600446600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\102.bin": [
+    17251584,
+    1795968400056052500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\103.bin": [
+    17106816,
+    1795968406355300500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\104.bin": [
+    17092416,
+    1795968410708119100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\105.bin": [
+    16968960,
+    1795968413333569900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\106.bin": [
+    17139840,
+    1795968417392101100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\107.bin": [
+    17048064,
+    1795968419973901800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\108.bin": [
+    17150016,
+    1795968422736949700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\109.bin": [
+    17097408,
+    1795968428656570300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\110.bin": [
+    17138496,
+    1795968430718596800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\111.bin": [
+    17107584,
+    1795968434302226200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\112.bin": [
+    17047296,
+    1795968436803833800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\113.bin": [
+    17098752,
+    1795968439184221500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\114.bin": [
+    17036928,
+    1795968443920692400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\115.bin": [
+    16995264,
+    1795968450054935300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\116.bin": [
+    17115840,
+    1795968452600316800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\117.bin": [
+    17136192,
+    1795968456620141400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\118.bin": [
+    17102784,
+    1795968458601013200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\119.bin": [
+    17031552,
+    1795968462621312800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\120.bin": [
+    17198016,
+    1795968466886309600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\121.bin": [
+    17062848,
+    1795968469184061900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\122.bin": [
+    17074752,
+    1795968475167532100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\123.bin": [
+    17124096,
+    1795968479830683300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\124.bin": [
+    17122752,
+    1795968482102512500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\125.bin": [
+    17111232,
+    1795968486995564900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\126.bin": [
+    17150784,
+    1795968489029058100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\group_catalog\\127.bin": [
+    17135808,
+    1795968491996884600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\assignment_report.md": [
+    3255,
+    1795990070565354000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\correct.py": [
+    17689,
+    1795973480694631800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\initial_collision_memberships.json": [
+    219845,
+    1795973516796221800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\post_preprocessing_overlap_verification_report.md": [
+    517,
+    1795990070565354000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\remaining_collision_review.md": [
+    20300,
+    1796017070476948700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\source_snapshot.json": [
+    32703,
+    1795973516343099600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\status.json": [
+    940,
+    1795990070565354000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\test_results.json": [
+    108,
+    1795973516799214700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\verify.py": [
+    14495,
+    1795973516823529200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\fold_assignments.npy": [
+    16000504,
+    1795973519870840100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\fold_counts.csv": [
+    362,
+    1795973530419337100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\group_fold.npy": [
+    11394227,
+    1795973516832958900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\supergroups.json": [
+    47674,
+    1795973530419337100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\validation_report.json": [
+    2110,
+    1795973530410808100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\fold_assignments.npy": [
+    16000504,
+    1795977022494044100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\fold_counts.csv": [
+    362,
+    1795977033788821300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\group_fold.npy": [
+    11394227,
+    1795977019641506600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\supergroups.json": [
+    55066,
+    1795977033788821300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\validation_report.json": [
+    2108,
+    1795977033773202500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\fold_assignments.npy": [
+    16000504,
+    1795980430944326200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\fold_counts.csv": [
+    362,
+    1795980441363865200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\group_fold.npy": [
+    11394227,
+    1795980428111561400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\supergroups.json": [
+    58096,
+    1795980441363865200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\validation_report.json": [
+    2107,
+    1795980441348243800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\fold_assignments.npy": [
+    16000504,
+    1795983739223026700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\fold_counts.csv": [
+    362,
+    1795983749784845600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\group_fold.npy": [
+    11394227,
+    1795983736645678000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\supergroups.json": [
+    58460,
+    1795983749784845600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\validation_report.json": [
+    2106,
+    1795983749784845600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\fold_assignments.npy": [
+    16000504,
+    1795987127264473400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\fold_counts.csv": [
+    362,
+    1795987138150815700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\group_fold.npy": [
+    11394227,
+    1795987124384812500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\supergroups.json": [
+    60033,
+    1795987138150815700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\validation_report.json": [
+    2107,
+    1795987138135227000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\results.json": [
+    3889,
+    1795990070534112500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_1\\config.json": [
+    3942,
+    1795987512743207500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_1\\matching_vectors.jsonl": [
+    1292,
+    1795987796040741800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_1\\overlap.json": [
+    739,
+    1795987796243899400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_1\\preprocessor.joblib": [
+    2057,
+    1795987512680950900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_2\\config.json": [
+    3929,
+    1795988065388484400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_2\\matching_vectors.jsonl": [
+    0,
+    1795988262049692300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_2\\overlap.json": [
+    725,
+    1795988354710167300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_2\\preprocessor.joblib": [
+    2041,
+    1795988065326005000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_3\\config.json": [
+    3924,
+    1795988636153616500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_3\\matching_vectors.jsonl": [
+    645,
+    1795988926227447700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_3\\overlap.json": [
+    741,
+    1795988926453587200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_3\\preprocessor.joblib": [
+    2041,
+    1795988636091143700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_4\\config.json": [
+    3965,
+    1795989261308216800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_4\\matching_vectors.jsonl": [
+    1616,
+    1795989543505247700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_4\\overlap.json": [
+    743,
+    1795989543708419300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795989261241691600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_5\\config.json": [
+    3979,
+    1795989813655162200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_5\\matching_vectors.jsonl": [
+    0,
+    1795990010205730000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_5\\overlap.json": [
+    723,
+    1795990069727836300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5\\post_preprocessing_overlap\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795989813589062100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\results.json": [
+    3936,
+    1795987124306676600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_1\\config.json": [
+    3939,
+    1795984103983320400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_1\\matching_vectors.jsonl": [
+    969,
+    1795984397557057000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_1\\overlap.json": [
+    744,
+    1795984397760135500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_1\\preprocessor.joblib": [
+    2057,
+    1795984103921026000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_2\\config.json": [
+    3928,
+    1795984752217307600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_2\\matching_vectors.jsonl": [
+    646,
+    1795985047395570400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_2\\overlap.json": [
+    762,
+    1795985047614265400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_2\\preprocessor.joblib": [
+    2041,
+    1795984752155082100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_3\\config.json": [
+    3929,
+    1795985469920127400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_3\\matching_vectors.jsonl": [
+    647,
+    1795985755416525100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_3\\overlap.json": [
+    742,
+    1795985755626569600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_3\\preprocessor.joblib": [
+    2041,
+    1795985469857864000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_4\\config.json": [
+    3963,
+    1795986171050959300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_4\\matching_vectors.jsonl": [
+    1937,
+    1795986461137631100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_4\\overlap.json": [
+    744,
+    1795986461371982000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795986170988697200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_5\\config.json": [
+    3981,
+    1795986819171525200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_5\\matching_vectors.jsonl": [
+    0,
+    1795987020073722400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_5\\overlap.json": [
+    726,
+    1795987123583790100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_4\\post_preprocessing_overlap\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795986819109320400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\results.json": [
+    3876,
+    1795983736614404900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_1\\config.json": [
+    3941,
+    1795980825443024700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_1\\matching_vectors.jsonl": [
+    646,
+    1795981139402218900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_1\\overlap.json": [
+    744,
+    1795981139620889200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_1\\preprocessor.joblib": [
+    2057,
+    1795980825380769400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_2\\config.json": [
+    3933,
+    1795981540308957700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_2\\matching_vectors.jsonl": [
+    0,
+    1795981757402296000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_2\\overlap.json": [
+    725,
+    1795981843918442900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_2\\preprocessor.joblib": [
+    2041,
+    1795981540262368300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_3\\config.json": [
+    3919,
+    1795982208095802200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_3\\matching_vectors.jsonl": [
+    324,
+    1795982478359718600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_3\\overlap.json": [
+    738,
+    1795982478579177000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_3\\preprocessor.joblib": [
+    2041,
+    1795982208033551600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_4\\config.json": [
+    3964,
+    1795982835954106000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_4\\matching_vectors.jsonl": [
+    0,
+    1795983033792269600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_4\\overlap.json": [
+    726,
+    1795983117729605000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795982835907326300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_5\\config.json": [
+    3981,
+    1795983466068173600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_5\\matching_vectors.jsonl": [
+    0,
+    1795983657480180000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_5\\overlap.json": [
+    725,
+    1795983735873474800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_3\\post_preprocessing_overlap\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795983466021576900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\results.json": [
+    3925,
+    1795980427985965000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_1\\config.json": [
+    3941,
+    1795977436777117800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_1\\matching_vectors.jsonl": [
+    2585,
+    1795977699964680100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_1\\overlap.json": [
+    742,
+    1795977700183372800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_1\\preprocessor.joblib": [
+    2057,
+    1795977436730485300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_2\\config.json": [
+    3936,
+    1795977978218762000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_2\\matching_vectors.jsonl": [
+    2585,
+    1795978337143331500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_2\\overlap.json": [
+    741,
+    1795978337346980000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_2\\preprocessor.joblib": [
+    2041,
+    1795977978140657300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_3\\config.json": [
+    3922,
+    1795978696108374900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_3\\matching_vectors.jsonl": [
+    2910,
+    1795979018335264100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_3\\overlap.json": [
+    741,
+    1795979018565418300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_3\\preprocessor.joblib": [
+    2041,
+    1795978696046010800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_4\\config.json": [
+    3964,
+    1795979429122415400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_4\\matching_vectors.jsonl": [
+    1294,
+    1795979733233606700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_4\\overlap.json": [
+    740,
+    1795979733436774100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795979429060162400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_5\\config.json": [
+    3980,
+    1795980138625790300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_5\\matching_vectors.jsonl": [
+    646,
+    1795980426661940600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_5\\overlap.json": [
+    743,
+    1795980426870491300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_2\\post_preprocessing_overlap\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795980138563513300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\results.json": [
+    4021,
+    1795977019516148300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_1\\config.json": [
+    3943,
+    1795973897664756800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_1\\matching_vectors.jsonl": [
+    6143,
+    1795974136677265400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_1\\overlap.json": [
+    764,
+    1795974136894605700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_1\\preprocessor.joblib": [
+    2057,
+    1795973897602389500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_2\\config.json": [
+    3927,
+    1795974517698880700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_2\\matching_vectors.jsonl": [
+    3556,
+    1795974798960473700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_2\\overlap.json": [
+    766,
+    1795974799179749400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_2\\preprocessor.joblib": [
+    2041,
+    1795974517652020400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_3\\config.json": [
+    3926,
+    1795975158393210500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_3\\matching_vectors.jsonl": [
+    4847,
+    1795975534946851400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_3\\overlap.json": [
+    748,
+    1795975535134339800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_3\\preprocessor.joblib": [
+    2041,
+    1795975158315205400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_4\\config.json": [
+    3965,
+    1795975907676682500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_4\\matching_vectors.jsonl": [
+    5492,
+    1795976281240800200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_4\\overlap.json": [
+    762,
+    1795976281443940300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795975907614467000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_5\\config.json": [
+    3978,
+    1795976709465356500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_5\\matching_vectors.jsonl": [
+    5493,
+    1795977018514213400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_5\\overlap.json": [
+    763,
+    1795977018717382200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_1\\post_preprocessing_overlap\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795976709403136000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\audit.py": [
+    14056,
+    1795969792188182700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\audit_report.md": [
+    1987,
+    1795972858564370500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\collision_cause_review.md": [
+    211281,
+    1795973174181840200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\results.json": [
+    4306,
+    1795972858564370500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\source_snapshot.json": [
+    28738,
+    1795969894408979200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\status.json": [
+    118,
+    1795972858579995300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\test_results.json": [
+    221,
+    1795969894408979200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_1\\config.json": [
+    3941,
+    1795970255264053800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_1\\matching_vectors.jsonl": [
+    37410,
+    1795970532397097400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_1\\overlap.json": [
+    762,
+    1795970532615764500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_1\\preprocessor.joblib": [
+    2057,
+    1795970255201796300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_2\\config.json": [
+    3925,
+    1795970840744644100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_2\\matching_vectors.jsonl": [
+    37990,
+    1795971108871492200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_2\\overlap.json": [
+    765,
+    1795971109105905900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_2\\preprocessor.joblib": [
+    2041,
+    1795970840682263000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_3\\config.json": [
+    3924,
+    1795971463337839200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_3\\matching_vectors.jsonl": [
+    31905,
+    1795971764657521000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_3\\overlap.json": [
+    765,
+    1795971764860693900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_3\\preprocessor.joblib": [
+    2041,
+    1795971463259744500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_4\\config.json": [
+    3964,
+    1795972081760227100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_4\\matching_vectors.jsonl": [
+    31903,
+    1795972339477446800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_4\\overlap.json": [
+    766,
+    1795972339680619200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795972081697748400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_5\\config.json": [
+    3986,
+    1795972627651385400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_5\\matching_vectors.jsonl": [
+    34802,
+    1795972857165936600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_5\\overlap.json": [
+    767,
+    1795972857385849800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\post_preprocessing_overlap_v1\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795972627588904600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\ab_settings.json": [
+    916,
+    1795518232738044100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\clean_storage.npy": [
+    2944069312,
+    1795518155352149900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\comparison_template.csv": [
+    544,
+    1795518232740036800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\completed_resumed.json": [
+    4607,
+    1795911912756876900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\execution_plan.md": [
+    6404,
+    1795518232737043900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\labels.npy": [
+    16000504,
+    1795518155294665200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\raw_row_ids.npy": [
+    64001632,
+    1795518155363291900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\reconstruction.json": [
+    6610,
+    1795518931855171200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\resume_20261125_134432.stderr.log": [
+    673,
+    1795596325703397700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\resume_20261125_134432.stdout.log": [
+    0,
+    1795596273043983100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\resume_20261127_154342.stderr.log": [
+    0,
+    1795776222101595700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\resume_20261127_154342.stdout.log": [
+    28594,
+    1795911862430971100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\resume_status.json": [
+    264,
+    1795911912756876900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\times.npy": [
+    128003136,
+    1795518155284178200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_1\\config.json": [
+    2267,
+    1795519126965877800
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_1\\overlap.json": [
+    517,
+    1795536782810454300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_1\\preprocessor.joblib": [
+    1545,
+    1795519126964539500
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_1\\vectors.sqlite": [
+    646971392,
+    1795531668466618700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_2\\config.json": [
+    3199,
+    1795776607466925000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_2\\overlap.json": [
+    519,
+    1795787544815680100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_2\\preprocessor.joblib": [
+    2073,
+    1795776607463052000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_2\\vectors.sqlite": [
+    748896256,
+    1795787362591812000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_3\\config.json": [
+    3199,
+    1795787908473381400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_3\\overlap.json": [
+    519,
+    1795813573736809700
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_3\\preprocessor.joblib": [
+    2073,
+    1795787908473381400
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_3\\vectors.sqlite": [
+    845754368,
+    1795812827833970300
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_4\\config.json": [
+    3196,
+    1795813876678316000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_4\\overlap.json": [
+    517,
+    1795850855103265200
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_4\\preprocessor.joblib": [
+    2073,
+    1795813876678316000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_4\\vectors.sqlite": [
+    1057411072,
+    1795845843851576900
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_5\\config.json": [
+    3197,
+    1795851321568526000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_5\\overlap.json": [
+    523,
+    1795911862430971100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_5\\preprocessor.joblib": [
+    2073,
+    1795851321552963600
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\fold_5\\vectors.sqlite": [
+    1345826816,
+    1795911245928466400
+  ],
+  "D:\\FYP-AdversarialAttacks\\pre_processing\\preprocess.py": [
+    4070,
+    1795364082982703200
+  ],
+  "D:\\FYP-AdversarialAttacks\\pre_processing\\preprocess_shared.py": [
+    18474,
+    1795370801196198900
+  ],
+  "D:\\FYP-AdversarialAttacks\\Model\\pipeline.py": [
+    10979,
+    1795364082980986200
+  ],
+  "D:\\FYP-AdversarialAttacks\\Model\\__init__.py": [
+    46,
+    1795364082979948300
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_1.csv": [
+    146725605,
+    1794565702554024700
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_10.csv": [
+    146536008,
+    1794565720621702900
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_11.csv": [
+    148428210,
+    1794565752590056400
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_12.csv": [
+    153629818,
+    1794565796394825500
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_13.csv": [
+    151016885,
+    1794565818425988400
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_14.csv": [
+    153329384,
+    1794565872227584800
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_15.csv": [
+    153194923,
+    1794565906834970900
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_16.csv": [
+    153017885,
+    1794565943385061000
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_17.csv": [
+    149859400,
+    1790766829900383600
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_18.csv": [
+    150807171,
+    1790766847496803000
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_19.csv": [
+    156962122,
+    1790766864949225500
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_2.csv": [
+    145496506,
+    1794565984719391400
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_20.csv": [
+    157610648,
+    1790766902508849700
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_21.csv": [
+    158679239,
+    1790766910194515300
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_22.csv": [
+    153268181,
+    1790766910180730500
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_23(in).csv": [
+    51705631,
+    1790766926637283200
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_3.csv": [
+    145618265,
+    1794566027868315500
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_4.csv": [
+    145220077,
+    1794566122727910400
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_5.csv": [
+    145230697,
+    1794566235373711900
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_6.csv": [
+    165814042,
+    1794566290271959400
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_7.csv": [
+    147175352,
+    1794566289785304900
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_8.csv": [
+    146639523,
+    1794566291370996200
+  ],
+  "D:\\FYP-AdversarialAttacks\\Raw_DATASET\\Network_dataset_9.csv": [
+    146509873,
+    1794566295348260000
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\Raw_DATASET\\lightgbm_model.joblib": [
+    1080918,
+    1795376242182119100
+  ],
+  "D:\\FYP-AdversarialAttacks\\model_results\\Raw_DATASET\\metrics.json": [
+    1378,
+    1795376242194085600
+  ]
+}

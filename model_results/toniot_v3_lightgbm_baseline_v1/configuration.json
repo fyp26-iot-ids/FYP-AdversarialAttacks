@@ -1,0 +1,318 @@
+{
+  "dataset": "Network TON_IoT",
+  "rows": 16000376,
+  "features": [
+    "src_port",
+    "dst_port",
+    "proto",
+    "service",
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "conn_state",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "dns_qclass",
+    "dns_qtype",
+    "dns_rcode",
+    "dns_AA",
+    "dns_RD",
+    "dns_RA",
+    "dns_rejected",
+    "http_request_body_len",
+    "http_response_body_len",
+    "http_status_code"
+  ],
+  "historical_parameters": {
+    "boosting_type": "gbdt",
+    "class_weight": "balanced",
+    "colsample_bytree": 0.8,
+    "importance_type": "split",
+    "learning_rate": 0.05,
+    "max_depth": 7,
+    "min_child_samples": 100,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 300,
+    "n_jobs": -1,
+    "num_leaves": 31,
+    "objective": "binary",
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 2.0,
+    "subsample": 0.8,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 1,
+    "verbosity": -1
+  },
+  "native_parameters": {
+    "boosting_type": "gbdt",
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 7,
+    "min_child_samples": 100,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "num_leaves": 31,
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 2.0,
+    "subsample": 0.8,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 1,
+    "verbosity": -1,
+    "objective": "binary",
+    "metric": "binary",
+    "num_threads": 4
+  },
+  "versions": {
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "psutil": "7.2.2"
+  },
+  "python": "3.13.15",
+  "threshold": 0.5,
+  "positive_class": 1,
+  "assignment_sha256": "d7d3f287327bdad5e7b4d5f329dda748abc9a86211c5cfe2149134d8d55e5951",
+  "inputs": {
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\correction_inputs.json": {
+      "bytes": 5510,
+      "mtime_ns": 1796017519845847700,
+      "sha256": "ce6edd6af0195eea97e3047eb462c197b67082efe6ac1327d09a31ea4959e300"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\new_collisions.json": {
+      "bytes": 2671,
+      "mtime_ns": 1796020864187041300,
+      "sha256": "323f415a01717f9504c9225927836662a3fa631f4ee55040633542a7edf51e30"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\source_snapshot.json": {
+      "bytes": 56544,
+      "mtime_ns": 1796017519843395100,
+      "sha256": "cb04c905c069c80b5d34e4d5fe1918f8c33ffc1dc694df7cb052e0bd5717eb30"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\status.json": {
+      "bytes": 327,
+      "mtime_ns": 1796020864190394800,
+      "sha256": "a3b7bd40910d23932d581a1026daf55e066e6dcd01f50437f8da5f03372bfea8"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\supergroups.json": {
+      "bytes": 61243,
+      "mtime_ns": 1796017519806605900,
+      "sha256": "be80c528e6c8299add434eb038ae11c8707842e0d3b14d0418283ab7c9797e5d"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\validation_report.json": {
+      "bytes": 2108,
+      "mtime_ns": 1796017519804610600,
+      "sha256": "3360c77181a28c7bf1de840d8785a5fd502f69d1db2aa96a8ac77ab7ead1d792"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\results.json": {
+      "bytes": 3880,
+      "mtime_ns": 1796020864185008400,
+      "sha256": "750859a7d5b3d6c4f1e740dfed1f451e586bf0e500a02f7a20094c52145f0fa9"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_1\\config.json": {
+      "bytes": 3941,
+      "mtime_ns": 1796017902055981900,
+      "sha256": "e6a892703a899530d89d4ddbf4afa18889a46779758d6edf2f88c2d359b98870"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_1\\overlap.json": {
+      "bytes": 745,
+      "mtime_ns": 1796018244976967000,
+      "sha256": "926b972b826686074b401f47f9462994952a27d6479f593ad2898edbe3e34dfd"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_2\\config.json": {
+      "bytes": 3931,
+      "mtime_ns": 1796018650476279000,
+      "sha256": "e02797c43af6dd30f7ccb96bc68248ac41b6c1ab6b7900efce68dea0e5047bd3"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_2\\overlap.json": {
+      "bytes": 726,
+      "mtime_ns": 1796018955941859100,
+      "sha256": "6453d826b0e559472f184356e480025f86f3f2617624f8fec8301ec3036c2e20"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_3\\config.json": {
+      "bytes": 3924,
+      "mtime_ns": 1796019340652331500,
+      "sha256": "e679f4ec77e196664e3896a974b2a940e957d9f914f17311d0467429272c757f"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_3\\overlap.json": {
+      "bytes": 741,
+      "mtime_ns": 1796019629502842000,
+      "sha256": "53adc3e996748a4d13673d6e56812ff035c68fdea9339edf4ad281b4e597abaf"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_4\\config.json": {
+      "bytes": 3964,
+      "mtime_ns": 1796019924996258900,
+      "sha256": "bd9b861095c2d31f7651a6db9a6ed809b49137b39915815f35fa0ff57d744dbd"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_4\\overlap.json": {
+      "bytes": 725,
+      "mtime_ns": 1796020226866541900,
+      "sha256": "8dcab062e4202284cf00ede8e32c9c787ac583e2f99460c69601f17384615ca2"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_5\\config.json": {
+      "bytes": 3982,
+      "mtime_ns": 1796020555824558900,
+      "sha256": "0f4a26e3588db82da5319207aaf174e3cc88a4b3da6f1cd693b9b9df759c85e3"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_5\\overlap.json": {
+      "bytes": 725,
+      "mtime_ns": 1796020863241868400,
+      "sha256": "91477368f1ec03cec3e24026092e9dab6d55d8ad9b7f000f2e34f97251c54bcd"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_1\\preprocessor.joblib": {
+      "bytes": 2057,
+      "mtime_ns": 1796017901950679800,
+      "sha256": "446425cd7d965bd565ea27f3b9e7f9ee8416018af2a2a89b7121f95ecbc44b5e"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_2\\preprocessor.joblib": {
+      "bytes": 2041,
+      "mtime_ns": 1796018650410299000,
+      "sha256": "041f5ac600dc375dabef62d6dd84cb187e0beadade6e6136ff091ee949b10b31"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_3\\preprocessor.joblib": {
+      "bytes": 2041,
+      "mtime_ns": 1796019340564580200,
+      "sha256": "0e29b66b4ca866185f57cb15b5ce081e7bc0c6ffed5726b0b4c1520bde81b368"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_4\\preprocessor.joblib": {
+      "bytes": 2073,
+      "mtime_ns": 1796019924896006200,
+      "sha256": "29b2089d3821b6345c65e92acd9e15ca71377b99d0a1d3ee9926d8dae1ed786f"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_5\\preprocessor.joblib": {
+      "bytes": 2073,
+      "mtime_ns": 1796020555725393000,
+      "sha256": "6b4a007865d47dda0a2b06144adb70ad0aff4394f7f013e1b56232c6519b8c4e"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\fold_assignments.npy": {
+      "bytes": 16000504,
+      "mtime_ns": 1796017506443552600,
+      "sha256": "d7d3f287327bdad5e7b4d5f329dda748abc9a86211c5cfe2149134d8d55e5951"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\group_fold.npy": {
+      "bytes": 11394227,
+      "mtime_ns": 1796017500242465100,
+      "sha256": "56c8bb538da1de7d9c0d677b161ea1e2df2cbb70ad8e25f9b2b29dd8fad7aae0"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\fold_counts.csv": {
+      "bytes": 362,
+      "mtime_ns": 1796017519812844200,
+      "sha256": "ac6010ae9484d2feb5d25f82508b6c23bd83745c8454f4633fbcf2cdde644aea"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\assignment_report.md": {
+      "bytes": 2544,
+      "mtime_ns": 1796020864188397700,
+      "sha256": "565a0658f844dc58b084f61789b43584d4e946d898866b261e3c8f56a98f4361"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap_verification_report.md": {
+      "bytes": 2083,
+      "mtime_ns": 1796020864190394800,
+      "sha256": "6382b25f53528ab4da1235bdf71e1071e7a09e2fe915367ca860032fc7c60607"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\clean_storage.npy": {
+      "bytes": 2944069312,
+      "mtime_ns": 1795518155352149900,
+      "sha256": "f166f5f73ea79fd1f32f1f4204272326f5eafa7bbd8622b68dd1e1ca51870eee"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\labels.npy": {
+      "bytes": 16000504,
+      "mtime_ns": 1795518155294665200,
+      "sha256": "870f8545656f89a21545659c3c69c7493ecf903a8ad83fc535f8f88e6e3450da"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\full_fold_preparation_v1\\reconstruction.json": {
+      "bytes": 6610,
+      "mtime_ns": 1795518931855171200,
+      "sha256": "9a9fba46a7a5ce51c226ea76d8dcd2d72a93ca2f5de46f9105977f820931efdb"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\row_group_ids.npy": {
+      "bytes": 64001632,
+      "mtime_ns": 1795968067844751200,
+      "sha256": "a14d2b43993493cf4d5fa0c836a06fc66ab60243f7981216a9b4e1c0a7a6eaf9"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\source_row_ids.npy": {
+      "bytes": 64001632,
+      "mtime_ns": 1795969089732196100,
+      "sha256": "1702ed913efaf8a0b78ce9b47c8ad4a831a74468c4de865edec0206ca7768968"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v1\\source_file_ranges.json": {
+      "bytes": 2664,
+      "mtime_ns": 1795969089757667700,
+      "sha256": "4ccd3b0f572114e599ae3935f8ba368ddf080c66895a6b9d38a3963da9145e85"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\baseline_metadata_reconciliation_v1\\reconciliation_report.md": {
+      "bytes": 11905,
+      "mtime_ns": 1796041799995915100,
+      "sha256": "0f9db7f5f15a2799e85ede8287b0d35abba66d915f552fa51c5a9c54883e65fa"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\baseline_metadata_reconciliation_v1\\evidence.json": {
+      "bytes": 40095,
+      "mtime_ns": 1796041799994505500,
+      "sha256": "c53daec82b34820ee22adfc0c4fcfe04cdcb3a5a13e023b9bb417901f1c6ad85"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\Raw_DATASET\\metrics.json": {
+      "bytes": 1378,
+      "mtime_ns": 1795376242194085600,
+      "sha256": "95c6e3baccdc5cfb7d9406494d8fced8b9930a2b3914c117ec8177fcebdbcf57"
+    },
+    "D:\\FYP-AdversarialAttacks\\pre_processing\\preprocess.py": {
+      "bytes": 4070,
+      "mtime_ns": 1795364082982703200,
+      "sha256": "260f9f2c0f929d909cea1993b879e2306e7d2e7e975f6dabb5e27e8d92fd9b7c"
+    },
+    "D:\\FYP-AdversarialAttacks\\pre_processing\\preprocess_shared.py": {
+      "bytes": 18474,
+      "mtime_ns": 1795370801196198900,
+      "sha256": "a3ea80dd22d1ec2ec80ff4acba2243cd17edc127e0fdd4a16b79b103cd7628d6"
+    },
+    "D:\\FYP-AdversarialAttacks\\Model\\pipeline.py": {
+      "bytes": 10979,
+      "mtime_ns": 1795364082980986200,
+      "sha256": "65ddc4407e68b2b411e402637e89048463898fc0f5b2b6560e08e6a6af13efa3"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_1\\matching_vectors.jsonl": {
+      "bytes": 1613,
+      "mtime_ns": 1796018244640416200,
+      "sha256": "97b60e8dabc2736ec05bbefa56048057322d050181061cc76dc715ec628d78ea"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_2\\matching_vectors.jsonl": {
+      "bytes": 0,
+      "mtime_ns": 1796018854933508100,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_3\\matching_vectors.jsonl": {
+      "bytes": 323,
+      "mtime_ns": 1796019629253528400,
+      "sha256": "ced6b3ab45d2a44fd4f5944706b4c7a5a8c4889e10b838c81d6d2237899741a5"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_4\\matching_vectors.jsonl": {
+      "bytes": 0,
+      "mtime_ns": 1796020143744261700,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v3\\post_preprocessing_overlap\\fold_5\\matching_vectors.jsonl": {
+      "bytes": 0,
+      "mtime_ns": 1796020757736736000,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "resource_limits": {
+    "startup_available_mib": 2000,
+    "runtime_available_mib": 800,
+    "worker_rss_mib": 1000,
+    "free_disk_gib": 20
+  },
+  "residual_matching_vectors_by_fold": [
+    5,
+    0,
+    1,
+    0,
+    0
+  ]
+}

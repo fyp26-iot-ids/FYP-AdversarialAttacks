@@ -1,0 +1,4552 @@
+[
+  {
+    "group_ids": [
+      2517186,
+      7768127
+    ],
+    "normal": 732,
+    "attack": 0,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      6071063,
+      6872388
+    ],
+    "normal": 68,
+    "attack": 0,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      674932,
+      9933316
+    ],
+    "normal": 0,
+    "attack": 4,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      742897,
+      3412803,
+      10534365,
+      11069020
+    ],
+    "normal": 0,
+    "attack": 4,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      147343,
+      2106010,
+      5933770
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      355384,
+      800330
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      1927767,
+      11185262
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2702264,
+      2968607
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2900728,
+      4234433
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5162556,
+      8278138
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5995804,
+      8042026,
+      11069019
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7351772,
+      10199899,
+      10377271
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8664196,
+      10177650
+    ],
+    "normal": 0,
+    "attack": 3,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      41360,
+      1109194
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      58049,
+      4774528
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      59385,
+      2463160
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      88691,
+      5162569
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      101949,
+      3039203
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      103253,
+      3040509
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      127503,
+      10186345
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      145965,
+      7445591
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      147345,
+      8603454
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      167450,
+      10760293
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      184418,
+      11311733
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      198295,
+      5895917
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      203309,
+      9104204
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      221697,
+      4494378
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      242120,
+      6651717
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      243151,
+      6652749
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      255794,
+      5953385
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      288071,
+      7942950
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      288496,
+      5273373
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      323119,
+      5129845
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      324025,
+      1035774
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      340402,
+      4255717
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      347495,
+      5065468
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      355382,
+      9523883
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      356209,
+      5074360
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      369925,
+      8648557
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      372454,
+      9363416
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      385713,
+      4123294
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      420815,
+      7365074
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      430414,
+      7819261
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      469504,
+      7324821
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      488537,
+      6365117
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      523300,
+      1057851
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      525384,
+      7913866
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      546343,
+      1881966
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      552141,
+      9899351
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      568449,
+      10448943
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      573235,
+      10988146
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      590219,
+      10559987
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      624521,
+      9080273
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      658111,
+      2972971
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      658411,
+      5109766
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      696709,
+      1498278
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      697145,
+      9687480
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      703564,
+      5599292
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      716515,
+      7748843
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      728794,
+      10342050
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      737647,
+      6525123
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      752868,
+      2088435
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      757195,
+      7345123
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      766871,
+      7799085
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      774179,
+      1486656
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      790354,
+      6933381
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      800328,
+      8989296
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      802494,
+      8280178
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      838270,
+      3774968
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      855151,
+      10824641
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      859034,
+      7001771
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      859547,
+      9582635
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      860543,
+      4331010
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      873645,
+      8528568
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      889954,
+      10948058
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      897885,
+      3122820
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      909532,
+      5271104
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      968882,
+      2571690
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1020234,
+      6006067
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      1033684,
+      5662787
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1043087,
+      8431358
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1051852,
+      3099299
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1053357,
+      1142937
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1055827,
+      10580256
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1059552,
+      11296890
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1067566,
+      3203684
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1071940,
+      10952373
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1077988,
+      2858568
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1088109,
+      9989876
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1093272,
+      6346333
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1122173,
+      4058484
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1139785,
+      11198086
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1189625,
+      9556361
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1193113,
+      6622872
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1196510,
+      6805215
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1212644,
+      8599979
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1217397,
+      6023977
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1218322,
+      1574128
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1236576,
+      2571613
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1241424,
+      9518977
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1264987,
+      6695253
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1265391,
+      9988579
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1271347,
+      1271348
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1350720,
+      1884592
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1355876,
+      2424713
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1368256,
+      8043884
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1369773,
+      1637381
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1374117,
+      3065382
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1386038,
+      1831337
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      1397807,
+      5581594
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1412419,
+      11026188
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1428164,
+      3919809
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1432189,
+      7129453
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1476144,
+      3344507
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1480408,
+      2460362
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1481441,
+      2727884
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1482807,
+      3885414
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1497663,
+      7906050
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1508760,
+      5425099
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1525138,
+      6421625
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1526089,
+      4373275
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1529913,
+      9006046
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1540427,
+      8483067
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1578813,
+      3625092
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1592716,
+      2216051
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1593250,
+      10671761
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1602206,
+      1780122
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      1602222,
+      8278127
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1628660,
+      3407555
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1645293,
+      2535399
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1646372,
+      2090776
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1674094,
+      2653059
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      1674287,
+      11376759
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      1679430,
+      4438099
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1695042,
+      2407201
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      1698509,
+      5258465
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1780117,
+      7209776
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1782054,
+      6856718
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1825230,
+      4227004
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1832522,
+      10377114
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1856916,
+      11114286
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1872838,
+      5522827
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      1888329,
+      5894761
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1910366,
+      10188657
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1925479,
+      9669345
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      1979609,
+      5006232
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      2077295,
+      9465377
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2084872,
+      4398667
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2091877,
+      5296251
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2118390,
+      7992348
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2126534,
+      3727386
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2163332,
+      9550719
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2168201,
+      6173868
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2173742,
+      6357743
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2179203,
+      8498467
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2190336,
+      4770419
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2210600,
+      8173819
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      2219951,
+      6760520
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2248731,
+      4562400
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2285664,
+      3085872
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2304312,
+      11294361
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2305057,
+      5865319
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2316650,
+      10593815
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2324054,
+      6507793
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2332064,
+      5713921
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2334196,
+      8297448
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2345322,
+      3945687
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2358469,
+      10546554
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2360224,
+      10014635
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2372363,
+      9047271
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2377534,
+      11278904
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2397066,
+      4977988
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2421719,
+      8296162
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2430880,
+      7326381
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2449115,
+      8234403
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2456617,
+      3078767
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2478777,
+      9777050
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2480130,
+      10668067
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2492784,
+      4181505
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2508892,
+      6425921
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2509089,
+      3931773
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2528967,
+      9382392
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2532446,
+      9385763
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2544594,
+      6906104
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2547400,
+      8154460
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2556680,
+      9855490
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2576914,
+      3999654
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2586778,
+      9796336
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2601462,
+      8743009
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2602998,
+      4560823
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2641310,
+      6646978
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2658095,
+      10668274
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2662948,
+      4887971
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      2734891,
+      10389078
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      2747718,
+      10847534
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2759448,
+      7921521
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2780832,
+      4292573
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2791616,
+      8042610
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2800990,
+      6985305
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2814755,
+      2903449
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2820558,
+      9584942
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2830429,
+      5322391
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2842695,
+      8361369
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      2867335,
+      7051315
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2872093,
+      7767454
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      2903139,
+      10290786
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2921314,
+      6215675
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      2956018,
+      3489553
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      2970579,
+      9468407
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3021734,
+      3732913
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      3067168,
+      9832545
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3086201,
+      9940842
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      3101560,
+      4703711
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3102376,
+      6663567
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3103064,
+      4705281
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      3108481,
+      7203473
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3127308,
+      4640389
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3138924,
+      4474350
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3140561,
+      9906124
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3150280,
+      5642583
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3153813,
+      8316739
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3168060,
+      8153041
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3169472,
+      9044087
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3203677,
+      3648170
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3212680,
+      11224834
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3216841,
+      5709856
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      3254255,
+      9130139
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3262119,
+      5488759
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3287672,
+      8451034
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3292181,
+      4628024
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3292186,
+      3470498
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3301763,
+      7308582
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3325589,
+      6887591
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3335407,
+      5382998
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      3347212,
+      10113251
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3348441,
+      11182630
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3365110,
+      3987821
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3372575,
+      9337608
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3373172,
+      8803433
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      3374432,
+      9427899
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3391026,
+      7842671
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3407812,
+      4297659
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3422188,
+      8318800
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3424116,
+      5828809
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3463215,
+      10940644
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3465269,
+      6582131
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3487960,
+      5179960
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3514075,
+      9924293
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3521520,
+      5748052
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3559599,
+      8455545
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3561257,
+      5698251
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3585710,
+      6524850
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3612765,
+      5215778
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3624270,
+      6563409
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3635060,
+      6039638
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3639974,
+      6312011
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3642850,
+      11031788
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3662161,
+      8737024
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3671341,
+      4204872
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3671565,
+      4651425
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3674606,
+      3674607
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3675787,
+      8483410
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      3683480,
+      10449259
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3685424,
+      9294468
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3687556,
+      4578671
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3689915,
+      5293067
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3710426,
+      8962685
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3723776,
+      7819479
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3726662,
+      4706624
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3727884,
+      7734266
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3773215,
+      5554438
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3789840,
+      9131629
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3883747,
+      8335036
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3886751,
+      8070873
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3899713,
+      4434500
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      3915208,
+      5429346
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      3951170,
+      4664006
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3959461,
+      5651654
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3961276,
+      4941558
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      3966763,
+      7350773
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4082728,
+      6488536
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4084286,
+      4886948
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4115343,
+      4382997
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4116861,
+      10615974
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4154332,
+      11366687
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4164102,
+      9239785
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4184603,
+      4719774
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4220428,
+      7159576
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      4287802,
+      5802605
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4354010,
+      6759954
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      4363251,
+      9171243
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4386694,
+      6346771
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      4434786,
+      11022039
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4445114,
+      8628677
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      4539218,
+      6053278
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4539227,
+      8010244
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      4547201,
+      9176240
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4575252,
+      6712701
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      4576572,
+      6001486
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4631616,
+      6679834
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4641272,
+      5353581
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4646386,
+      9275529
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      4661909,
+      7777684
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4662752,
+      8579398
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4681183,
+      9665888
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4690289,
+      10476441
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4690536,
+      8962923
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      4721925,
+      5791206
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      4749326,
+      7953968
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4750459,
+      6710557
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4762055,
+      10459574
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      4775871,
+      9583061
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4819957,
+      9359809
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4841438,
+      7334301
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      4844853,
+      10274333
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      4861437,
+      8243864
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      4881041,
+      9865839
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4885407,
+      9780968
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4886316,
+      7111546
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4936315,
+      9386658
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      4937230,
+      8497434
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      4955370,
+      7180674
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5017690,
+      8221981
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5058645,
+      7017501
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5061062,
+      6753593
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5062301,
+      6843585
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5064066,
+      6400166
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5076805,
+      7391282
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5132122,
+      10917870
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5145020,
+      5501484
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5162597,
+      10502927
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5195019,
+      6619705
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5197850,
+      10359854
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5197868,
+      8224136
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5200033,
+      8671260
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5205617,
+      8943157
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5206246,
+      6364178
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5218858,
+      8156178
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5225983,
+      10032648
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5244553,
+      10406758
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5285927,
+      9291936
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5303896,
+      9487676
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5332265,
+      7558005
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5334904,
+      9252006
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5335260,
+      9252381
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5358450,
+      6961628
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      5392390,
+      8418972
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5398184,
+      10739306
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5412079,
+      7281861
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5414906,
+      10132932
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5455322,
+      7413633
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5480474,
+      5836932
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5482027,
+      9041914
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5501702,
+      6214162
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      5529362,
+      6597878
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5532117,
+      7223225
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5538111,
+      7051587
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5557247,
+      9384700
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5560854,
+      11347408
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5592107,
+      7817657
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5640374,
+      10713942
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5660579,
+      8152919
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5685542,
+      11383156
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5706113,
+      8998883
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5708208,
+      11316462
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5750609,
+      6195898
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5776512,
+      10760866
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5785895,
+      10770270
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5790773,
+      8549514
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      5826579,
+      8229489
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      5857631,
+      11197954
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      5989887,
+      8214399
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6002078,
+      10897166
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6003514,
+      8049850
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6005667,
+      7073500
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      6020340,
+      9224640
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6044875,
+      9961320
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6093978,
+      7340015
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6144077,
+      9704088
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6157492,
+      7225204
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      6181227,
+      10452934
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6206034,
+      7184698
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6233619,
+      9348235
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6240498,
+      9177042
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6244680,
+      10426896
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6274517,
+      8587456
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6291828,
+      9139194
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6308131,
+      10490525
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6314524,
+      8538737
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      6362198,
+      8586343
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6401979,
+      7024618
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6411578,
+      8279961
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6443861,
+      10626031
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6469021,
+      9672213
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      6551105,
+      6639545
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6555540,
+      9669851
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6579739,
+      11297179
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6622036,
+      10093240
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6628323,
+      8496885
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6667259,
+      8357972
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6728407,
+      7617514
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6765898,
+      8633789
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      6782264,
+      9094774
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6811517,
+      8412298
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      6846105,
+      8980518
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6846361,
+      8180283
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6910902,
+      7444690
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6930659,
+      8354074
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      6939036,
+      8095259
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6963492,
+      8475770
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      6973836,
+      7418488
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      6980124,
+      9026026
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      7018980,
+      10667329
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7021283,
+      7999182
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7042182,
+      9356236
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7068600,
+      7869331
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7085353,
+      10111746
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7085490,
+      7708090
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7105805,
+      7906476
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7139363,
+      11323416
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7140383,
+      8208113
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7142601,
+      9723730
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      7143978,
+      8389989
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      7155861,
+      10182343
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7155880,
+      10004407
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7222791,
+      11228851
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7241513,
+      10623387
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7338578,
+      9474214
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7343486,
+      8588861
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7372669,
+      10754613
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7388013,
+      7832616
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7410992,
+      9725089
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7447836,
+      9940350
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7451166,
+      10477223
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7486371,
+      8376266
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7521492,
+      10458430
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7558281,
+      10228296
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7600891,
+      9469614
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7603144,
+      9649887
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7605631,
+      10987860
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      7624889,
+      9671643
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7712873,
+      7890699
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7720260,
+      10746792
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7743594,
+      8188815
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7804766,
+      9229372
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7807240,
+      11011809
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7821658,
+      10136166
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      7823970,
+      10494270
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      7827699,
+      10765169
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7849098,
+      9985622
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      7938574,
+      11233109
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7961677,
+      11345473
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      7963656,
+      10723266
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      7963834,
+      10100896
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7979659,
+      9493339
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      7998550,
+      10401969
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8002244,
+      10584137
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8010816,
+      10681277
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8012354,
+      8101762
+    ],
+    "normal": 2,
+    "attack": 0,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8067056,
+      10203483
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8072784,
+      9319419
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8085953,
+      9777586
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8110623,
+      9534898
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      8132325,
+      10001983
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8134032,
+      8934582
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8135680,
+      8491831
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8203440,
+      10784944
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8220950,
+      9556190
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      8242644,
+      9310918
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8253412,
+      8609076
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8287333,
+      10156521
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8331804,
+      10201258
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      8366891,
+      11215550
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      8377531,
+      8822146
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8419197,
+      9665316
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8442714,
+      10935375
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8489435,
+      10536475
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8633796,
+      11304872
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8633828,
+      9880345
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 3
+  },
+  {
+    "group_ids": [
+      8708771,
+      9687759
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8712085,
+      9424008
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      8712218,
+      10492366
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      8767278,
+      11349421
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8768057,
+      8856364
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8780412,
+      9225834
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8824369,
+      9804011
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      8841836,
+      9643327
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      8852152,
+      9832087
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      8992707,
+      11218982
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9000340,
+      11226739
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9006913,
+      10520473
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9049761,
+      10919243
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      9069930,
+      10405259
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9090302,
+      10425599
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      9134999,
+      11272000
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9348636,
+      10861639
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9624232,
+      10692184
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      9738053,
+      10449904
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      9850861,
+      10028793
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 5
+  },
+  {
+    "group_ids": [
+      9874783,
+      10497373
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      10034800,
+      10924729
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      10182650,
+      10538270
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 2
+  },
+  {
+    "group_ids": [
+      10189207,
+      10366651
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 4
+  },
+  {
+    "group_ids": [
+      10241465,
+      11131997
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  },
+  {
+    "group_ids": [
+      10288920,
+      11179694
+    ],
+    "normal": 0,
+    "attack": 2,
+    "fold": 1
+  }
+]

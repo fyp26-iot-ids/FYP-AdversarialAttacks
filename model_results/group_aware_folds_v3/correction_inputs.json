@@ -1,0 +1,185 @@
+{
+  "remaining_records": [
+    {
+      "fold": 1,
+      "group_ids": [
+        8633828,
+        9880345
+      ],
+      "vector_hex": "39e5d8bffb170bbf0000004000000000e76f4940e5a582400404b0be000000407db58dbd419bf940fe2b9040e57f83bf7d2b9fbf00000040000000400000004000000040000000400000004000000040325994ba4850d4bb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 1,
+      "group_ids": [
+        1193113,
+        6622872
+      ],
+      "vector_hex": "36a79a3e370304bf0000404000000000003b2640708cb2be0404b0be000030417db58dbd5e114d3f313c543f0f31513fd80f493f00000040000000400000004000000040000000400000004000000040325994ba4850d4bb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 1,
+      "group_ids": [
+        8110623,
+        9534898
+      ],
+      "vector_hex": "8693803f370304bf0000404000000000e5712640708cb2be0404b0be000030417db58dbd5e114d3f313c543f0f31513fd80f493f00000040000000400000004000000040000000400000004000000040325994ba4850d4bb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 1,
+      "group_ids": [
+        3086201,
+        9940842
+      ],
+      "vector_hex": "7a946d3f370304bf0000404000000000a9022640708cb2be0404b0be000030417db58dbd5e114d3f313c543f0f31513fd80f493f00000040000000400000004000000040000000400000004000000040325994ba4850d4bb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 3,
+      "group_ids": [
+        5017690,
+        8221981
+      ],
+      "vector_hex": "3087463f539f03bf0000404000000000acf32540dc88b2be1ff8afbe000030419f7e8dbdecf74c3f2d25543fa644513fcc21493f00000040000000400000004000000040000000400000004000000040a5e19cbad38fd7bb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 3,
+      "group_ids": [
+        624521,
+        9080273
+      ],
+      "vector_hex": "87ce2c3f539f03bf0000404000000000dbe12540dc88b2be1ff8afbe000030419f7e8dbdecf74c3f2d25543fa644513fcc21493f00000040000000400000004000000040000000400000004000000040a5e19cbad38fd7bb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 4,
+      "group_ids": [
+        1525138,
+        6421625
+      ],
+      "vector_hex": "a4e6a23ef7e709bf000040400000000018570840cb7ab2bedaf3afbe0000104173898dbd3f494d3f7e43543ff26c513fedbc503f00000040000000400000004000000040000000400000004000000040d42890ba0738dabb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 4,
+      "group_ids": [
+        2480130,
+        10668067
+      ],
+      "vector_hex": "b9a4a2bd64e903bf0000404000000000a0562640cb7ab2bedaf3afbe0000304173898dbd3f494d3f7e43543ff26c513fbd38493f00000040000000400000004000000040000000400000004000000040d42890ba0738dabb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 4,
+      "group_ids": [
+        2334196,
+        8297448
+      ],
+      "vector_hex": "5420b03e64e903bf0000404000000000b3482640cb7ab2bedaf3afbe0000304173898dbd3f494d3f7e43543ff26c513fbd38493f00000040000000400000004000000040000000400000004000000040d42890ba0738dabb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 4,
+      "group_ids": [
+        5017690,
+        8221981
+      ],
+      "vector_hex": "d805473f64e903bf000040400000000012f72540cb7ab2bedaf3afbe0000304173898dbd3f494d3f7e43543ff26c513fbd38493f00000040000000400000004000000040000000400000004000000040d42890ba0738dabb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    },
+    {
+      "fold": 4,
+      "group_ids": [
+        7804766,
+        9229372
+      ],
+      "vector_hex": "bf51233f64e903bf000040400000000069742640cb7ab2bedaf3afbe0000304173898dbd3f494d3f7e43543ff26c513fbd38493f00000040000000400000004000000040000000400000004000000040d42890ba0738dabb00000040",
+      "train_normal": 0,
+      "train_attack": 1,
+      "validation_normal": 0,
+      "validation_attack": 1
+    }
+  ],
+  "pairs": [
+    [
+      624521,
+      9080273
+    ],
+    [
+      1193113,
+      6622872
+    ],
+    [
+      1525138,
+      6421625
+    ],
+    [
+      2334196,
+      8297448
+    ],
+    [
+      2480130,
+      10668067
+    ],
+    [
+      3086201,
+      9940842
+    ],
+    [
+      5017690,
+      8221981
+    ],
+    [
+      7804766,
+      9229372
+    ],
+    [
+      8110623,
+      9534898
+    ],
+    [
+      8633828,
+      9880345
+    ]
+  ],
+  "startup_resources": {
+    "available_mib": 2875.98046875,
+    "free_disk_gib": 164.92775344848633
+  },
+  "maximum_correction_passes": 1,
+  "previous_assignment": "D:\\FYP-AdversarialAttacks\\model_results\\group_aware_folds_v2\\iteration_5",
+  "reused_assignment_code_sha256": "6764a80d8f69f8a1d23677ffa797890df1f18234fdd2884cd49442db947ab828"
+}

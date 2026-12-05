@@ -10,11 +10,11 @@ Use a Windows machine with at least 16 GB physical RAM, at least 6,144 MiB curre
 
 ## 1. Get the code and required artifacts
 
-Use branch `zainab-toniot-v3-lightgbm-baseline` in https://github.com/Haseeb-Farooq1/FYP-AdversarialAttacks. Do not push to main. The last verified branch push published only existing commit f2321ec32d18228ebbd6985508c047dbdbfe51c8; it did not publish the uncommitted baseline work. Obtain the reviewed current code from Zainab until a real collaboration checkpoint is committed. Do not assume cloning supplies the runner.
+Use branch `zainab-toniot-v3-lightgbm-baseline` in https://github.com/Haseeb-Farooq1/FYP-AdversarialAttacks. Do not push to main. This collaboration checkpoint includes the portable baseline runner, tests, preprocessing fix, investigation code and compact provenance/validation records. Clone this branch for current code; retrieve the 11 required binary inputs separately from Zainab's shared Drive copy. See CHECKPOINT_FILES.md for the exact split. Do not replace current Git code with an older Drive copy.
 
-The runner and launcher currently require the repository at `D:\FYP-AdversarialAttacks`. They use absolute paths and Windows process supervision. A different drive/path or OS requires a reviewed portability update, not ad hoc edits to input metadata.
+The runner and launcher now discover the project root automatically on Windows, including paths with spaces. See [the portable handoff guide](model_results/toniot_v3_lightgbm_baseline_v1/PORTABLE_HANDOFF.md) and its exact handoff_inputs.json transfer list. Use your chosen project directory instead of D:\FYP-AdversarialAttacks in the examples below. Other operating systems still require a supervisor portability update.
 
-`model_results/` is ignored by Git. Obtain the following from the trusted project handoff, using shared storage separately from ordinary Git:
+`model_results/` remains ignored by default; this checkpoint explicitly tracks selected small files. Obtain any missing manifest inputs from the trusted project handoff, using shared storage separately from ordinary Git:
 
 - `model_results/toniot_v3_lightgbm_baseline_v1/`: runner.py, runner_support.py, monitoring.py, launch_background.ps1, configuration.json, all tests, training plan and corrective reports. Do not copy a live process lock or reuse another machine's process ownership as evidence of a running worker.
 - Every file named in `configuration.json` under `inputs`. This is the authoritative exact path/hash/size/mtime manifest, including all five saved preprocessors even for the Fold 1 preflight.
@@ -38,7 +38,7 @@ Get-FileHash .\model_results\group_aware_folds_v3\fold_assignments.npy -Algorith
 
 Expected assignment SHA-256: `d7d3f287327bdad5e7b4d5f329dda748abc9a86211c5cfe2149134d8d55e5951`.
 
-The runner also requires exact file sizes and nanosecond mtimes. Transfer tooling must preserve timestamps; a hash match alone will not bypass its mtime check. If transfer changes timestamps or a file/hash is missing, stop and reconcile with Zainab. Do not rewrite manifests to hide mismatches. Only load joblib preprocessors from the trusted, hash-verified handoff.
+The portable runner requires exact file sizes and SHA-256 hashes on every input check. Transfer timestamps may differ; original mtimes remain unchanged in the provenance manifest. If a file/hash is missing or inconsistent, stop and reconcile with Zainab. Do not rewrite manifests to hide mismatches. Only load joblib preprocessors from the trusted, hash-verified handoff.
 
 ## 2. Prepare the environment
 
