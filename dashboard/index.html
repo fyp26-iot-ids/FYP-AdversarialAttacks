@@ -1,3 +1,211 @@
 ﻿<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Analyze network traffic with a LightGBM intrusion detector"><title>Sentinel | Traffic detection</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="layout"><aside><div class="brand"><span class="brand-icon">S</span><div><strong>Sentinel</strong><small>IDS WORKSPACE</small></div></div><div class="side-label">WORKSPACE</div><a class="nav active" href="#detect">◫ <span>Traffic detection</span></a><a class="nav" href="#results">◈ <span>Results</span></a><a class="nav" href="#performance">⌁ <span>Model evaluation</span></a><a class="nav" href="#pipeline">⚙ <span>Training</span></a><div class="side-bottom"><div class="side-label">PROJECT</div><strong>Network intrusion detection</strong><p>LightGBM · Binary classification</p></div></aside><main><header><div><div class="eyebrow">SECURITY ANALYTICS <span>/</span> DETECTION</div><h1>Traffic detection</h1><p>Analyze network flows and investigate potential attacks.</p></div><span class="tag" id="connection">CONNECTING</span></header><div id="notice" role="status" class="notice">Connecting to the detection service…</div><section class="intro" id="detect"><div><span class="pill">NETWORK ANALYSIS</span><h2>See what’s happening in your traffic.</h2><p>Upload a compatible Zeek-style CSV to classify each flow as normal or attack.</p></div><div class="intro-symbol" aria-hidden="true">◈</div></section><section class="panel upload-panel"><div><span class="eyebrow">NEW ANALYSIS</span><h2>Analyze a traffic file</h2><p>Choose a UTF-8 CSV containing the model’s network-flow features. Maximum 20 MiB and 50,000 rows per file.</p></div><form id="detect-form" class="detection-form"><label class="file-label" for="traffic-file">Traffic CSV file</label><input id="traffic-file" type="file" accept=".csv,text/csv" required><button id="analyze" disabled>Analyze traffic</button></form><p id="detect-status" role="status" class="run-status">Select a file to get started.</p></section><div class="section-heading" id="results"><div><span class="eyebrow">CURRENT ANALYSIS</span><h2>Detection results</h2></div><button id="download" class="secondary" disabled>Download predictions</button></div><section class="cards" aria-label="Detection summary"><div class="card"><div class="card-title">Flows analyzed <span>◈</span></div><div class="value" id="total">—</div><small>Rows in the selected file</small></div><div class="card"><div class="card-title">Flagged as attack <span>◈</span></div><div class="value" id="attacks">—</div><small>Model predictions</small></div><div class="card"><div class="card-title">Predicted normal <span>◈</span></div><div class="value" id="normal">—</div><small>Model predictions</small></div><div class="card"><div class="card-title">Flagged rate <span>◈</span></div><div class="value" id="rate">—</div><small>Of analyzed flows</small></div></section><section class="panel results-panel"><div class="panel-head"><div><span class="eyebrow">FLOW PREDICTIONS</span><h2>Analysis details</h2><p id="results-note">Results will appear here after analysis. Predictions are not confirmed incidents.</p></div></div><div class="table-wrap"><table><thead><tr><th>Row</th><th>Source</th><th>Destination</th><th>Protocol</th><th>Prediction</th><th>Attack probability</th></tr></thead><tbody id="result-rows"><tr><td colspan="6" class="empty">No traffic analyzed yet</td></tr></tbody></table></div></section><div class="section-heading" id="performance"><div><span class="eyebrow">MODEL EVALUATION</span><h2>Held-out test performance</h2></div><span class="muted" id="dataset">No report loaded</span></div><p class="explanation">These metrics describe a previous labeled test set, not the traffic you just uploaded.</p><section id="cards" class="cards" aria-label="Model evaluation metrics"></section><div class="grid"><section class="panel"><div class="panel-head"><div><span class="eyebrow">TEST RESULTS</span><h2>Detection breakdown</h2><p>Actual labels compared with model predictions.</p></div><span class="tag">CONFUSION MATRIX</span></div><div class="matrix-label">PREDICTED</div><div class="matrix" id="matrix"></div><p class="matrix-foot">Rows represent actual classes; columns represent predicted classes.</p></section><section class="panel"><div class="panel-head"><div><span class="eyebrow">MODEL QUALITY</span><h2>Evaluation metrics</h2><p>A closer look at performance on test data.</p></div></div><div id="metrics" class="metric-list"></div></section></div><section class="panel pipeline" id="pipeline"><div class="panel-head"><div><span class="eyebrow">MODEL TRAINING</span><h2>Prepare the detector</h2><p>Train on the CSV files in Raw_DATASET and save the model with its fitted preprocessor. This can take a long time.</p></div><button id="run" disabled>Run training</button></div><div class="steps"><div><b>01</b><span>Prepare data<small>Clean and split flows</small></span></div><div><b>02</b><span>Train model<small>Five chronological folds</small></span></div><div><b>03</b><span>Evaluate<small>Score the held-out test set</small></span></div></div><div id="run-status" class="run-status" aria-live="polite"></div><pre id="logs" hidden></pre></section><footer>FYP · IoT intrusion detection <span>Model predictions require investigation</span></footer></main></div><script src="app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Evaluate LightGBM and MLP intrusion detection and verified constrained PGD experiments on ToN_IoT network flows.">
+  <title>Sentinel | ToN_IoT evaluation</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230064e6' d='M32 3 56 12v17c0 15-10 26-24 32C18 55 8 44 8 29V12z'/%3E%3Cpath fill='white' d='M29 18h6v17h-6zm0 22h6v6h-6z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" aria-hidden="true">
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8-8 9.5-4.7-1.5-8-4.7-8-9.5V6z"/><path d="M12 8v5M12 16.5v.1"/></symbol>
+    <symbol id="icon-flow" viewBox="0 0 24 24"><path d="M4 6h11M4 12h16M4 18h11"/><path d="m16 3 4 3-4 3M16 15l4 3-4 3"/></symbol>
+    <symbol id="icon-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M15 9v11"/></symbol>
+    <symbol id="icon-compare" viewBox="0 0 24 24"><path d="M7 7h13M16 3l4 4-4 4M17 17H4M8 13l-4 4 4 4"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6zM14 2v5h5M9 12h6M9 16h6"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v13M7 11l5 5 5-5M4 20h16"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.1"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <a class="brand" href="#detect" aria-label="Sentinel dashboard home">
+        <span class="brand-mark"><svg><use href="#icon-shield"/></svg></span>
+        <span><strong>Sentinel</strong><small>GUARDBREAKER WORKSPACE</small></span>
+      </a>
+      <div class="side-label">EVALUATION WORKSPACE</div>
+      <nav class="navigation">
+        <a class="nav active" href="#detect"><svg><use href="#icon-flow"/></svg><span>Analyze traffic</span></a>
+        <a class="nav" href="#results"><svg><use href="#icon-table"/></svg><span>Detection results</span></a>
+        <a class="nav" href="#experiments"><svg><use href="#icon-chart"/></svg><span>Saved PGD experiments</span></a>
+        <a class="nav" href="#comparison"><svg><use href="#icon-compare"/></svg><span>Custom CSV comparison</span></a>
+        <a class="nav" href="#pipeline"><svg><use href="#icon-lock"/></svg><span>Training</span></a>
+      </nav>
+      <div class="side-bottom">
+        <div class="side-label">EXPERIMENT SCOPE</div>
+        <strong>ToN_IoT network flows</strong>
+        <p>LightGBM and MLP<br>Separate surrogate for LightGBM PGD</p>
+        <span class="scope-badge"><span></span> Models kept separate</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">ADVERSARIAL ROBUSTNESS <span>/</span> TWO DETECTORS</div>
+          <h1>IoT intrusion detection</h1>
+          <p>Analyze traffic and measure constrained PGD evasion without mixing model results.</p>
+        </div>
+        <span class="connection-tag" id="connection"><span class="status-dot"></span>CONNECTING</span>
+      </header>
+
+      <div class="dataset-strip" aria-label="Current experiment scope">
+        <span><strong>Dataset</strong> ToN_IoT only</span>
+        <span><strong>Upload detector</strong> <span id="detector-scope">LightGBM</span></span>
+        <span><strong>Decision threshold</strong> 0.50</span>
+        <span><strong>PGD</strong> 20 steps · α 0.05</span>
+      </div>
+
+      <div id="notice" role="status" class="notice info"><svg><use href="#icon-info"/></svg><span>Connecting to the local detection service…</span></div>
+
+      <section class="section-block" id="detect" aria-labelledby="detect-title">
+        <div class="section-heading">
+          <div class="section-number">01</div>
+          <div><span class="eyebrow">ORDINARY DETECTION</span><h2 id="detect-title">Analyze traffic</h2><p>Classify raw network flows as predicted normal or predicted attack.</p></div>
+        </div>
+        <div class="panel upload-panel">
+          <div class="panel-heading"><div><h3>Choose a raw traffic CSV</h3><p>The file must contain the required Zeek-style model features. Labels are optional for ordinary prediction.</p></div><span class="limit-label">64 MiB · 100,000 rows maximum</span></div>
+          <form id="detect-form" class="analysis-form">
+            <label class="model-picker" for="detect-model"><span>Detector</span><select id="detect-model"><option value="lightgbm">LightGBM</option><option value="mlp">MLP</option></select><small>Frozen model, shared verified preprocessing</small></label>
+            <label class="dropzone" id="traffic-dropzone" for="traffic-file">
+              <input id="traffic-file" type="file" accept=".csv,text/csv" required>
+              <span class="upload-icon"><svg><use href="#icon-upload"/></svg></span>
+              <span class="dropzone-copy"><strong>Drop a traffic CSV here, or browse</strong><small>UTF-8 raw network-flow records, not prepared model inputs</small><span class="file-selection" id="traffic-file-info">No file selected</span></span>
+            </label>
+            <button id="analyze" class="button primary" type="submit" disabled><svg><use href="#icon-flow"/></svg>Analyze traffic</button>
+          </form>
+          <p class="table-note demo-file-note">For a label-free demonstration, use <code>dashboard_experiments/demo_upload/ton_iot_unlabelled_100k.csv</code>. Predictions are not accuracy metrics.</p>
+          <p id="detect-status" role="status" class="run-status">Select a CSV file to begin.</p>
+        </div>
+      </section>
+
+      <section class="section-block results-section" id="results" aria-labelledby="results-title">
+        <div class="section-heading compact">
+          <div><span class="eyebrow">CURRENT UPLOAD</span><h2 id="results-title">Detection results</h2><p>All uploaded rows are scored on the server. The table below is only a preview.</p></div>
+          <button id="download" class="button secondary" type="button" disabled><svg><use href="#icon-download"/></svg>Download 100-row preview</button>
+        </div>
+        <div class="metric-grid four-columns">
+          <article class="metric-card"><span>Flows analyzed</span><strong id="total">—</strong><small>Rows in the selected file</small></article>
+          <article class="metric-card attack-card"><span>Flagged as attack</span><strong id="attacks">—</strong><small>Attack score at least 0.50</small></article>
+          <article class="metric-card safe-card"><span>Predicted normal</span><strong id="normal">—</strong><small>Attack score below 0.50</small></article>
+          <article class="metric-card"><span>Flagged rate</span><strong id="rate">—</strong><small>Predicted attacks divided by all rows</small></article>
+        </div>
+        <div class="panel table-panel">
+          <div class="table-heading"><div><span class="eyebrow">FLOW PREDICTIONS</span><h3>Analysis details</h3></div><span class="preview-badge">10 rows per page</span></div>
+          <p id="results-note" class="table-note">Run an analysis to see predictions. Predictions are not confirmed incidents.</p>
+          <div class="table-toolbar" aria-label="Detection preview controls">
+            <label class="search-field" for="result-search"><svg><use href="#icon-search"/></svg><input id="result-search" type="search" placeholder="Search source or destination" disabled></label>
+            <label class="select-field" for="result-filter"><span>Show</span><select id="result-filter" disabled><option value="all">All predictions</option><option value="Attack">Attack only</option><option value="Normal">Normal only</option></select></label>
+          </div>
+          <div class="empty-state" id="results-empty"><svg><use href="#icon-table"/></svg><strong>No traffic analyzed yet</strong><span>Your prediction preview will appear here.</span></div>
+          <div id="results-table-content" hidden>
+            <div class="table-scroll"><table><thead><tr><th>Row</th><th>Source</th><th>Destination</th><th>Protocol</th><th>Prediction</th><th>Attack score</th></tr></thead><tbody id="result-rows"></tbody></table></div>
+            <div class="pagination"><span id="result-page-info" role="status">Page 1 of 1</span><div><button id="result-prev" class="button icon-button" type="button" aria-label="Previous detection page"><svg class="flip"><use href="#icon-chevron"/></svg>Previous</button><button id="result-next" class="button icon-button" type="button" aria-label="Next detection page">Next<svg><use href="#icon-chevron"/></svg></button></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="experiments" aria-labelledby="experiments-title">
+        <div class="section-heading">
+          <div class="section-number">02</div>
+          <div><span class="eyebrow">VERIFIED PRECOMPUTED RESULTS</span><h2 id="experiments-title">Saved PGD experiments</h2><p>Explore real saved results. Changing a selector never starts training or PGD.</p></div>
+        </div>
+        <div class="panel experiment-control-panel">
+          <div class="experiment-controls">
+            <label class="model-picker" for="experiment-model"><span>Model view</span><select id="experiment-model" disabled><option value="lightgbm">LightGBM</option><option value="mlp">MLP</option><option value="compare">Compare Models</option></select></label>
+            <label class="model-picker" for="experiment-kind"><span>Experiment</span><select id="experiment-kind" disabled><option value="shared_1000">Fresh shared 1,000 attacks</option><option value="mixed_100k">Mixed 100,000 rows</option></select></label>
+            <label class="model-picker" for="experiment-epsilon"><span>Precomputed epsilon</span><select id="experiment-epsilon" disabled></select></label>
+          </div>
+          <div class="form-action-row"><p id="experiment-status" role="status" class="run-status">Connect to the local server to load verified results.</p><button id="experiment-download" class="button secondary" type="button" disabled><svg><use href="#icon-download"/></svg>Download displayed summary</button></div>
+        </div>
+        <div class="empty-state experiment-empty" id="experiment-empty"><svg><use href="#icon-chart"/></svg><strong>Loading verified experiments</strong><span>Only results covered by the independent verification report will appear.</span></div>
+        <div id="experiment-results" hidden>
+          <div class="result-title-row"><div><span class="eyebrow">SAVED RESULT EXPLORER</span><h3 id="experiment-result-title">Experiment results</h3></div><span class="preview-badge" id="experiment-scope">Verified</span></div>
+          <article class="panel trend-panel"><div class="panel-heading simple"><div><span class="eyebrow">EPSILON RESPONSE</span><h3>Evasion across saved epsilon values</h3><p>Each point is a separate attack run from the same original rows. No values are interpolated or relabelled.</p></div></div><div id="epsilon-chart" class="chart-container"></div><div id="epsilon-table" class="table-scroll compact-table"></div></article>
+          <div id="experiment-models" class="experiment-models"></div>
+        </div>
+      </section>
+
+      <section class="section-block" id="comparison" aria-labelledby="comparison-title">
+        <div class="section-heading">
+          <div class="section-number">03</div>
+          <div><span class="eyebrow">MATCHED PAIR EVALUATION</span><h2 id="comparison-title">Before and after PGD</h2><p>Compare the same labelled network flows before and after constrained adversarial changes.</p></div>
+        </div>
+        <div class="panel comparison-upload-panel">
+          <div class="panel-heading"><div><h3>Upload the matched raw CSV pair</h3><p>Both files need identical, unique <code>sample_id</code> values in the same order, plus unchanged true labels. Normal rows must remain identical.</p></div><span class="limit-label">64 MiB per file</span></div>
+          <div class="warning-note"><svg><use href="#icon-info"/></svg><span>Use raw Zeek-style CSVs, not prepared model inputs. Select the detector that was attacked; both files are evaluated by that same frozen model. General metrics require both normal and attack rows. Attack-only pairs support attack recall and evasion analysis, not general accuracy. Uploading a pair never starts PGD.</span></div>
+          <form id="compare-form">
+            <label class="model-picker comparison-model-picker" for="comparison-model"><span>Detector</span><select id="comparison-model"><option value="lightgbm">LightGBM</option><option value="mlp">MLP</option></select><small>Compare one matched pair at a time using the selected model</small></label>
+            <div class="paired-uploads">
+              <label class="dropzone compact-dropzone" id="original-dropzone" for="original-file">
+                <input id="original-file" type="file" accept=".csv,text/csv" required>
+                <span class="upload-icon"><svg><use href="#icon-file"/></svg></span>
+                <span class="dropzone-copy"><strong>Original CSV before PGD</strong><small>Raw flows with labels and sample IDs</small><span class="file-selection" id="original-file-info">No file selected</span></span>
+              </label>
+              <label class="dropzone compact-dropzone" id="adversarial-dropzone" for="adversarial-file">
+                <input id="adversarial-file" type="file" accept=".csv,text/csv" required>
+                <span class="upload-icon"><svg><use href="#icon-file"/></svg></span>
+                <span class="dropzone-copy"><strong>Adversarial CSV after PGD</strong><small>The same rows in the same order</small><span class="file-selection" id="adversarial-file-info">No file selected</span></span>
+              </label>
+            </div>
+            <div class="form-action-row"><p id="compare-status" role="status" class="run-status">Select both matched CSV files.</p><button id="compare" class="button primary" type="submit" disabled><svg><use href="#icon-compare"/></svg>Compare before and after</button></div>
+          </form>
+        </div>
+
+        <div class="empty-state comparison-empty" id="comparison-empty"><svg><use href="#icon-compare"/></svg><strong>No matched comparison yet</strong><span>Upload the original and adversarial pair to evaluate evasion.</span></div>
+        <div id="comparison-results" hidden>
+          <div class="result-title-row"><div><span class="eyebrow">MATCHED EVALUATION</span><h3 id="comparison-result-title">PGD comparison results</h3></div><span class="preview-badge" id="comparison-scope">Attack-only sample</span></div>
+          <div class="metric-grid four-columns comparison-metrics">
+            <article class="metric-card"><span id="before-primary-label">Before PGD attack recall</span><strong id="before-primary">—</strong><small id="before-primary-note">Detected attacks before perturbation</small></article>
+            <article class="metric-card safe-card"><span id="after-primary-label">After PGD attack recall</span><strong id="after-primary">—</strong><small id="after-primary-note">Attacks still detected after perturbation</small></article>
+            <article class="metric-card attack-card"><span>Successful evasions</span><strong id="evasion-total">—</strong><small>Detected before, predicted normal after</small></article>
+            <article class="metric-card attack-card"><span>Evasion rate</span><strong id="evasion-percent">—</strong><small>Among attacks detected before PGD</small></article>
+          </div>
+          <p id="comparison-note" class="interpretation-note"></p>
+          <div class="evaluation-pair">
+            <article class="panel evaluation-panel"><div class="evaluation-title"><div><span class="eyebrow">ORIGINAL FLOWS</span><h3>Before PGD</h3></div><span class="state-label">Baseline</span></div><div class="matrix" id="before-matrix"></div><div class="metric-list" id="before-metrics"></div></article>
+            <article class="panel evaluation-panel"><div class="evaluation-title"><div><span class="eyebrow">PERTURBED FLOWS</span><h3>After PGD</h3></div><span class="state-label adversarial">Uploaded pair</span></div><div class="matrix" id="after-matrix"></div><div class="metric-list" id="after-metrics"></div></article>
+          </div>
+          <div class="panel table-panel comparison-table-panel">
+            <div class="table-heading"><div><span class="eyebrow">ROW-LEVEL AUDIT</span><h3>Matched flow details</h3></div><span class="preview-badge">10 rows per page</span></div>
+            <p id="comparison-table-note" class="table-note"></p>
+            <div class="table-toolbar" aria-label="Comparison preview controls">
+              <label class="search-field" for="comparison-search"><svg><use href="#icon-search"/></svg><input id="comparison-search" type="search" placeholder="Search sample ID"></label>
+              <label class="select-field" for="comparison-filter"><span>Show</span><select id="comparison-filter"><option value="all">All preview rows</option><option value="evasion">Successful evasions</option><option value="detected">Detected after PGD</option><option value="new">New attack detections</option></select></label>
+            </div>
+            <div class="table-scroll"><table><thead><tr><th>Sample</th><th>True label</th><th>Before</th><th>Before score</th><th>After</th><th>After score</th><th>Evasion</th></tr></thead><tbody id="comparison-rows"></tbody></table></div>
+            <div class="pagination"><span id="comparison-page-info" role="status">Page 1 of 1</span><div><button id="comparison-prev" class="button icon-button" type="button"><svg class="flip"><use href="#icon-chevron"/></svg>Previous</button><button id="comparison-next" class="button icon-button" type="button">Next<svg><use href="#icon-chevron"/></svg></button></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="pipeline" aria-labelledby="pipeline-title">
+        <div class="section-heading">
+          <div class="section-number">04</div>
+          <div><span class="eyebrow">MODEL MAINTENANCE</span><h2 id="pipeline-title">Training</h2><p>Training rebuilds the detector. It is separate from both ordinary detection and PGD evaluation.</p></div>
+        </div>
+        <div class="panel training-panel">
+          <div class="training-top"><div><span class="eyebrow">PRESENTATION SAFETY</span><h3>Training is locked for this dashboard</h3><p>The ready detector does not need retraining. This prevents an accidental run against a missing or incorrect <code>Raw_DATASET</code> folder.</p></div><button id="run" class="button secondary" type="button" disabled><svg><use href="#icon-lock"/></svg>Training locked</button></div>
+          <div class="training-steps"><div><span>01</span><strong>Prepare data</strong><small>Clean and chronologically split raw ToN_IoT flows.</small></div><div><span>02</span><strong>Train LightGBM</strong><small>Fit the model using the training pipeline, outside this presentation.</small></div><div><span>03</span><strong>Evaluate</strong><small>Save metrics from the held-out chronological test set.</small></div></div>
+          <p id="run-status" role="status" class="run-status">Use the verified detector for the demonstration. No training process will start from this page.</p>
+          <pre id="logs" hidden></pre>
+        </div>
+      </section>
+
+      <footer><span>GuardBreaker · FYP adversarial robustness evaluation</span><span>ToN_IoT · LightGBM and MLP kept separate</span></footer>
+    </main>
+  </div>
+</body>
+</html>
